@@ -55,6 +55,12 @@ main article {
   font-size: 0.875rem;
 }
 
+.destination-country {
+  margin: 6px 0 0;
+  font-size: 0.9rem;
+  color: #d6e8e5;
+}
+
 main article h2 {
   margin: 0;
   font-family: Georgia, serif;
