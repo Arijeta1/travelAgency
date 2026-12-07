@@ -7,7 +7,99 @@
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200">
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;1,500&display=swap"
+      rel="stylesheet">
+    <style>
+.header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: transparent;
+    z-index: 10;
+    box-shadow: none;
+}
+.intro-section {
+    min-height: 90vh;
+
+    background: linear-gradient(
+        rgba(0, 0, 0, 0.20),
+        rgba(0, 0, 0, 0.55)
+    ), url("img/homeBackground.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+
+    padding: 0 10%;
+    color: white;
+}
+
+.intro-section-content {
+    max-width: 1100px;
+}
+
+.intro-section-subtitle {
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+
+.intro-section h1 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(45px, 6vw, 95px);
+    font-weight: 400;
+    line-height: 1.1;
+    margin-bottom: 30px;
+}
+
+.intro-section-description {
+    font-size: 21px;
+    line-height: 1.7;
+    max-width: 700px;
+    margin-bottom: 40px;
+}
+
+.intro-section-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.primary-btn,
+.secondary-btn {
+    padding: 20px 35px;
+    border-radius: 40px;
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.primary-btn {
+    background-color: #F8CCCC;
+    color: #263442;
+}
+
+.primary-btn:hover {
+    background-color: #F5ABAF;
+}
+
+.secondary-btn {
+    border: 1px solid white;
+    color: white;
+}
+
+.secondary-btn:hover {
+    background-color: white;
+    color: #263442;
+}
+</style>
+
 </head>
+
 <body>
     
 <!--Navbar-->
@@ -33,11 +125,44 @@
                 <a href="#ContactUs" class="nav-link">Contact Us</a>
             </li>
         </ul>
-        
+     
         <button class="btn-kerko-oferte">Browse Offers</button>
 
     </nav>
 </header>
+
+
+<section class="intro-section" id="home">
+
+    <div class="intro-section-content">
+
+        <p class="intro-section-subtitle">
+            EXPLORE • DREAM • DISCOVER
+        </p>
+
+        <h1>
+            Your next stop,
+            <em>your next adventure.</em>
+        </h1>
+
+        <p class="intro-section-description">
+            Discover breathtaking destinations, unforgettable
+            experiences and journeys designed just for you.
+            Your adventure starts here.
+        </p>
+
+        <div class="intro-section-buttons">
+            <a href="#Offers" class="primary-btn">
+                Browse Offers →
+            </a>
+            <a href="#Destinations" class="secondary-btn">
+                Explore Destinations
+            </a>
+        </div>
+    </div>
+</section>
     
+
+
 </body>
 </html>
