@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Zbulo Prizrenin, Kalanë, Urën e Gurit dhe Xhaminë e Sinan Pashës.">
+  <title>Prizren | TravelAgency</title>
+
+  <style>
+    :root {
+      --sfondi: #f8f2e6;
+      --teksti: #103b3f;
+      --gjelber: #006b60;
+      --e-hapur: #dce9df;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--sfondi);
+      color: var(--teksti);
+      font: 1rem/1.6 system-ui, sans-serif;
+    }
+
+    main {
+      width: min(1150px, calc(100% - 32px));
+      margin: 24px auto 40px;
+    }
+
+    a {
+      color: var(--gjelber);
+      text-underline-offset: 4px;
+    }
+
+    a:focus-visible {
+      outline: 3px solid var(--gjelber);
+      outline-offset: 4px;
+    }
+
+    .back {
+      display: inline-block;
+      margin-bottom: 20px;
+      font-weight: 700;
+    }
+
+    .hero, .cards {
+      display: grid;
+      gap: 20px;
+    }
+
+    .hero {
+      align-items: center;
+    }
+
+    .hero-photo {
+      display: block;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      border-radius: 28px;
+    }
+
+    .tags, .facts {
+      display: flex;
+      flex-wrap: wrap;
+    }
+
+    .tags {
+      gap: 10px;
+    }
+
+    .tags span {
+      padding: 4px 14px;
+      border-radius: 999px;
+      background: var(--e-hapur);
+      font-weight: 700;
+    }
+
+    h1, h2, .subtitle {
+      font-family: Georgia, serif;
+    }
+
+    h1 {
+      margin: 10px 0 0;
+      font-size: clamp(3.25rem, 7vw, 5rem);
+      line-height: 1.05;
+    }
+
+    .subtitle {
+      margin: 8px 0 14px;
+      color: var(--gjelber);
+      font-size: clamp(1.5rem, 3vw, 2rem);
+      font-style: italic;
+    }
+
+    .description {
+      max-width: 56ch;
+      font-size: 1.125rem;
+    }
+
+    .facts {
+      gap: 12px 28px;
+      margin: 22px 0;
+    }
+
+    .facts dt {
+      font-size: 0.9rem;
+    }
+
+    .facts dd {
+      margin: 0;
+      font-weight: 700;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 10px 20px;
+      border-radius: 999px;
+      background: var(--gjelber);
+      color: white;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .places {
+      margin-top: 32px;
+      padding-top: 20px;
+      border-top: 1px solid #b9c9bf;
+    }
+
+    h2 {
+      margin: 0 0 16px;
+      font-size: clamp(1.75rem, 4vw, 2.25rem);
+    }
+
+    .place {
+      overflow: hidden;
+      border-radius: 18px;
+      background: var(--e-hapur);
+      color: var(--teksti);
+      text-decoration: none;
+    }
+
+    .place img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+    }
+
+    .place-text {
+      display: block;
+      padding: 14px 18px 18px;
+    }
+
+    .place strong {
+      display: block;
+      margin-bottom: 4px;
+      color: var(--gjelber);
+      font-size: 1.125rem;
+    }
+
+    .place:hover strong {
+      text-decoration: underline;
+    }
+
+    @media (min-width: 720px) {
+      .hero {
+        grid-template-columns: minmax(0, 420px) minmax(0, 1fr);
+        gap: 36px;
+      }
+
+      .hero-photo {
+        aspect-ratio: 1;
+      }
+
+      .cards {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+    .button[data-preferuar] {
+  display: inline-block;
+  padding: 11px 20px;
+  border: 1px solid #006b60;
+  border-radius: 999px;
+  background: transparent;
+  color: #006b60;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.button[data-preferuar][aria-pressed="true"] {
+  background: #dce9df;
+}
+  </style>
+</head>
+<body>
+  <main>
+    <a class="back" href="destinations.html">← Të gjitha destinacionet</a>
+
+    <section class="hero" aria-labelledby="titulli">
+      <img class="hero-photo" src="assets/images/prizren.jpg"
+           alt="Ura e Gurit mbi Lumbardh dhe qyteti i Prizrenit në mbrëmje">
+
+      <div>
+        <div class="tags">
+          <span>Qytet</span>
+          <span>Kosovë</span>
+        </div>
+
+        <h1 id="titulli">Prizren</h1>
+        <p class="subtitle">Një shëtitje nëpër qytetin e vjetër.</p>
+        <p class="description">
+          Shëtit pranë Lumbardhit, kalo nëpër Shatërvan dhe ngjitu
+          në Kala për me e pa qytetin nga lart.
+        </p>
+
+        <dl class="facts">
+          <div>
+            <dt>Koha e sugjeruar</dt>
+            <dd>Pranverë ose vjeshtë</dd>
+          </div>
+          <div>
+            <dt>Qëndrimi i sugjeruar</dt>
+            <dd>1 – 2 ditë</dd>
+          </div>
+          <div>
+            <dt>Vendndodhja</dt>
+            <dd>Prizren, Kosovë</dd>
+          </div>
+        </dl>
+
+        <a class="button" href="#vendet">Shiko vendet për vizitë ↓</a>
+        <button class="button" type="button"
+        data-preferuar="theth" aria-pressed="false">
+  ♡ Shto në të preferuara
+</button>
+        
+      </div>
+    </section>
+    
+
+    <section class="places" aria-labelledby="vendet">
+      <h2 id="vendet">Mos i humbisni këto vende</h2>
+
+      <div class="cards">
+        <a class="place"
+           href="https://www.google.com/maps/search/?api=1&amp;query=Kalaja+e+Prizrenit">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/c/c5/Kalaja_e_Prizrenit_-_Kosov%C3%AB.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" alt="" loading="lazy">
+          <span class="place-text">
+            <strong>Kalaja e Prizrenit ↗</strong>
+            Pamje mbi qytetin e vjetër dhe malet përreth.
+          </span>
+        </a>
+
+        <a class="place"
+           href="https://www.google.com/maps/search/?api=1&amp;query=Ura+e+Gurit+Prizren">
+          <img src="assets/images/prizren.jpg" alt="" loading="lazy">
+          <span class="place-text">
+            <strong>Ura e Gurit ↗</strong>
+            Ura historike mbi lumin Lumbardh.
+          </span>
+        </a>
+
+        <a class="place"
+           href="https://www.google.com/maps/search/?api=1&amp;query=Xhamia+e+Sinan+Pashes+Prizren">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEr52NMlUrxLqCzyT3FblGglIkUxVBaTS_BjAJfVzHTA&s=10" alt="" loading="lazy">
+          <span class="place-text">
+            <strong>Xhamia e Sinan Pashës ↗</strong>
+            Xhamia historike pranë Shatërvanit.
+          </span>
+        </a>
+      </div>
+    </section>
+  </main>
+  <script>
+  document.querySelectorAll("[data-preferuar]").forEach((butoni) => {
+    const celesi = `${butoni.dataset.preferuar}-preferuar`;
+
+    function shfaqPreferencen(ruajtur) {
+      butoni.setAttribute("aria-pressed", String(ruajtur));
+      butoni.textContent = ruajtur
+        ? "♥ Hiqe nga të preferuarat"
+        : "♡ Shto në të preferuara";
+    }
+
+    try {
+      shfaqPreferencen(localStorage.getItem(celesi) === "true");
+    } catch {
+      shfaqPreferencen(false);
+    }
+
+    butoni.addEventListener("click", () => {
+      const ruajtur = butoni.getAttribute("aria-pressed") === "false";
+      shfaqPreferencen(ruajtur);
+
+      try {
+        localStorage.setItem(celesi, String(ruajtur));
+      } catch {
+        // Butoni funksionon deri në rifreskim edhe pa ruajtje lokale.
+      }
+    });
+  });
+</script>
+</body>
+</html>

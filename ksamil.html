@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ksamil | TravelAgency</title>
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: #f8f2e6;
+      color: #103b3f;
+      font: 1rem/1.5 system-ui, sans-serif;
+    }
+
+    main {
+      width: min(1150px, calc(100% - 40px));
+      margin: 20px auto 36px;
+    }
+
+    a { color: inherit; }
+
+    .back, .more {
+      color: #006b60;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .back {
+      display: inline-block;
+      margin: 0 0 18px 12px;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 420px) minmax(0, 1fr);
+      gap: 36px;
+      align-items: center;
+    }
+
+    .hero-photo {
+      display: block;
+      width: 100%;
+      aspect-ratio: 1 / 0.98;
+      object-fit: cover;
+      border-radius: 28px;
+    }
+
+    .tags, .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .tags span {
+      border-radius: 999px;
+      background: #dce9df;
+      padding: 4px 14px;
+      font-weight: 650;
+    }
+
+    h1, h2, .subtitle { font-family: Georgia, serif; }
+
+    h1 {
+      margin: 8px 0 0;
+      font-size: clamp(3.5rem, 7vw, 5rem);
+      line-height: 1;
+    }
+
+    .subtitle {
+      margin: 8px 0 16px;
+      color: #00766b;
+      font-size: clamp(1.5rem, 3vw, 2rem);
+      font-style: italic;
+    }
+
+    .subtitle::after {
+      content: "";
+      display: block;
+      width: 110px;
+      height: 2px;
+      margin-top: 3px;
+      background: #00766b;
+    }
+
+    .description {
+      margin: 0;
+      max-width: 58ch;
+      font-size: 1.15rem;
+    }
+
+    .facts {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      margin: 24px 0 30px;
+    }
+
+    .facts div { padding: 0 14px; }
+    .facts div:first-child { padding-left: 0; }
+    .facts div + div { border-left: 1px solid #c9d3ca; }
+    .facts dt { font-size: 0.9rem; }
+    .facts dd { margin: 2px 0 0; font-weight: 750; }
+
+    .button {
+      display: inline-block;
+      padding: 11px 20px;
+      border: 1px solid #006b60;
+      border-radius: 999px;
+      background: transparent;
+      color: #006b60;
+      font: inherit;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .primary {
+      background: #006b60;
+      color: white;
+      box-shadow: 0 6px 12px #103b3f26;
+    }
+
+    .button[aria-pressed="true"] { background: #dce9df; }
+
+    .places {
+      margin-top: 32px;
+      padding-top: 24px;
+      border-top: 1px solid #c9d3ca;
+    }
+
+    .places-heading {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px 20px;
+      margin-bottom: 16px;
+    }
+
+    h2 {
+      margin: 0;
+      font-size: clamp(1.75rem, 4vw, 2.25rem);
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .place {
+      position: relative;
+      display: block;
+      overflow: hidden;
+      min-height: 185px;
+      border-radius: 18px;
+      background: #dce9df;
+    }
+
+    .place img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      min-height: 185px;
+      aspect-ratio: 2 / 1;
+      object-fit: cover;
+    }
+
+    .place span {
+      position: absolute;
+      bottom: 14px;
+      left: 14px;
+      right: 14px;
+      width: fit-content;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: #fffaf0;
+      font-weight: 700;
+    }
+
+    dialog {
+      width: min(440px, calc(100% - 32px));
+      border: 0;
+      border-radius: 20px;
+      padding: 24px;
+      background: #f8f2e6;
+      color: #103b3f;
+    }
+
+    dialog::backdrop { background: #103b3f80; }
+
+    @media (max-width: 760px) {
+      .hero { grid-template-columns: 1fr; gap: 22px; }
+      .hero-photo { aspect-ratio: 4 / 3; }
+      .cards { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="back" href="destinations.html">← Të gjitha destinacionet</a>
+
+    <section class="hero" aria-labelledby="titulli">
+      <img class="hero-photo" src="assets/images/ksamil.jpg"
+           alt="Bregdeti i Ksamilit">
+
+      <div>
+        <div class="tags"><span>Det</span><span>Shqipëri</span></div>
+        <h1 id="titulli">Ksamil</h1>
+        <p class="subtitle">Arratisje drejt parajsës.</p>
+        <p class="description">
+          Shijo plazhet me ujë kristalor, ishujt e vegjël dhe perëndimet
+          e diellit në jug të Shqipërisë.
+        </p>
+
+        <dl class="facts">
+          <div><dt>Koha ideale</dt><dd>Maj – Shtator</dd></div>
+          <div><dt>Qëndrimi</dt><dd>3 – 5 ditë</dd></div>
+          <div><dt>Vendndodhja</dt><dd>Sarandë, Shqipëri</dd></div>
+        </dl>
+
+        <div class="actions">
+          <button class="button primary" id="rezervo" type="button">
+            Rezervo udhëtimin →
+          </button>
+          <button class="button" id="preferuar" type="button" aria-pressed="false">
+            ♡ Shto në të preferuara
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="places" aria-labelledby="vendet">
+      <div class="places-heading">
+        <h2 id="vendet">Mos i humbisni këto vende</h2>
+        <a class="more" href="https://www.google.com/maps/search/?api=1&query=Ksamil">
+          Shiko më shumë →
+        </a>
+      </div>
+
+      <div class="cards">
+        <a class="place" href="https://www.google.com/maps/search/?api=1&query=Ishujt+e+Ksamilit">
+          <img src="assets/images/ishujt-ksamil.jpg" alt=""
+               onerror="this.onerror=null; this.src='assets/images/ksamil.jpg';">
+          <span>Ishujt e Ksamilit</span>
+        </a>
+
+        <a class="place" href="https://www.expoaus.org/upload/userfiles/images/Butrinti.jpg">
+          <img src="assets/images/Butrinti.jpg" alt=""
+               onerror="this.onerror=null; this.hidden=true;">
+          <span>Parku i Butrintit</span>
+        </a>
+
+        <a class="place" href="https://cdn.himara.net/images/beaches/pulebardha-beach/01.webp">
+          <img src="assets/images/plazhi i pulebardhes.webp" alt=""
+               onerror="this.onerror=null; this.hidden=true;">
+          <span>Plazhi i Pulëbardhës</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="rezervimi" aria-labelledby="titulli-rezervimit">
+    <h2 id="titulli-rezervimit">Rezervo udhëtimin</h2>
+    <p>Rezervimet online për Ksamilin ende nuk janë të hapura.</p>
+    <form method="dialog">
+      <button class="button" type="submit">Mbylle</button>
+    </form>
+  </dialog>
+
+  <script>
+    const rezervimi = document.querySelector("#rezervimi");
+    const preferuar = document.querySelector("#preferuar");
+
+    document.querySelector("#rezervo").addEventListener("click", () => {
+      rezervimi.showModal();
+    });
+
+    function shfaqPreferencen(ruajtur) {
+      preferuar.setAttribute("aria-pressed", String(ruajtur));
+      preferuar.textContent = ruajtur
+        ? "♥ Hiqe nga të preferuarat"
+        : "♡ Shto në të preferuara";
+    }
+
+    try {
+      shfaqPreferencen(localStorage.getItem("ksamil-preferuar") === "true");
+    } catch {
+      // Butoni funksionon edhe kur shfletuesi nuk lejon ruajtjen lokale.
+    }
+
+    preferuar.addEventListener("click", () => {
+      const ruajtur = preferuar.getAttribute("aria-pressed") === "false";
+      shfaqPreferencen(ruajtur);
+
+      try {
+        localStorage.setItem("ksamil-preferuar", String(ruajtur));
+      } catch {
+      }
+    });
+  </script>
+</body>
+</html>
