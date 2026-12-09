@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Zbulo Rugovën, Grykën e Rugovës, Bogën dhe Liqenatin.">
+  <title>Rugovë | TravelAgency</title>
+
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: #f8f2e6;
+      color: #103b3f;
+      font: 1rem/1.5 system-ui, sans-serif;
+    }
+
+    main {
+      width: min(1150px, calc(100% - 40px));
+      margin: 20px auto 36px;
+    }
+
+    a { color: inherit; }
+
+    :focus-visible {
+      outline: 3px solid #006b60;
+      outline-offset: 4px;
+    }
+
+    .back, .more {
+      color: #006b60;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .back {
+      display: inline-block;
+      margin: 0 0 18px 12px;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 420px) minmax(0, 1fr);
+      gap: 36px;
+      align-items: center;
+    }
+
+    .hero-photo {
+      display: block;
+      width: 100%;
+      aspect-ratio: 1 / 0.98;
+      object-fit: cover;
+      border-radius: 28px;
+    }
+
+    .tags, .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .tags span {
+      padding: 4px 14px;
+      border-radius: 999px;
+      background: #dce9df;
+      font-weight: 650;
+    }
+
+    h1, h2, .subtitle { font-family: Georgia, serif; }
+
+    h1 {
+      margin: 8px 0 0;
+      font-size: clamp(3.5rem, 7vw, 5rem);
+      line-height: 1;
+    }
+
+    .subtitle {
+      margin: 8px 0 16px;
+      color: #00766b;
+      font-size: clamp(1.5rem, 3vw, 2rem);
+      font-style: italic;
+    }
+
+    .subtitle::after {
+      content: "";
+      display: block;
+      width: 110px;
+      height: 2px;
+      margin-top: 3px;
+      background: #00766b;
+    }
+
+    .description {
+      max-width: 58ch;
+      margin: 0;
+      font-size: 1.15rem;
+    }
+
+    .facts {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      margin: 24px 0 30px;
+    }
+
+    .facts div { padding: 0 14px; }
+    .facts div:first-child { padding-left: 0; }
+    .facts div + div { border-left: 1px solid #c9d3ca; }
+    .facts dt { font-size: 0.9rem; }
+    .facts dd { margin: 2px 0 0; font-weight: 750; }
+
+    .button {
+      padding: 11px 20px;
+      border: 1px solid #006b60;
+      border-radius: 999px;
+      background: transparent;
+      color: #006b60;
+      font: inherit;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .primary {
+      background: #006b60;
+      color: white;
+      box-shadow: 0 6px 12px #103b3f26;
+    }
+
+    .button[aria-pressed="true"] { background: #dce9df; }
+
+    .places {
+      margin-top: 32px;
+      padding-top: 24px;
+      border-top: 1px solid #c9d3ca;
+    }
+
+    .places-heading {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px 20px;
+      margin-bottom: 16px;
+    }
+
+    h2 {
+      margin: 0;
+      font-size: clamp(1.75rem, 4vw, 2.25rem);
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .place {
+      position: relative;
+      display: block;
+      overflow: hidden;
+      border-radius: 18px;
+      background: #dce9df;
+    }
+
+    .place img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 2 / 1;
+      min-height: 185px;
+      object-fit: cover;
+    }
+
+    .place span {
+      position: absolute;
+      bottom: 14px;
+      left: 14px;
+      max-width: calc(100% - 28px);
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: #fffaf0;
+      font-weight: 700;
+    }
+
+    .credits { font-size: 0.8rem; }
+
+    dialog {
+      width: min(440px, calc(100% - 32px));
+      padding: 24px;
+      border: 0;
+      border-radius: 20px;
+      background: #f8f2e6;
+      color: #103b3f;
+    }
+
+    dialog::backdrop { background: #103b3f80; }
+
+    @media (max-width: 760px) {
+      .hero { grid-template-columns: 1fr; gap: 22px; }
+      .hero-photo { aspect-ratio: 4 / 3; }
+      .cards { grid-template-columns: 1fr; }
+      .facts div { padding-inline: 8px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="back" href="destinations.html">← Të gjitha destinacionet</a>
+
+    <section class="hero" aria-labelledby="titulli">
+      <img class="hero-photo" src="assets/images/rugova.jpg"
+           alt="Pamje e maleve të Rugovës">
+
+      <div>
+        <div class="tags"><span>Mal</span><span>Kosovë</span></div>
+        <h1 id="titulli">Rugovë</h1>
+        <p class="subtitle">Nga gryka e thellë te liqenet malore.</p>
+        <p class="description">
+          Ndiqe rrugën nga Peja nëpër Grykën e Rugovës, ndalu në Bogë
+          dhe zbulo shtigjet që të çojnë drejt Liqenatit.
+        </p>
+
+        <dl class="facts">
+          <div><dt>Sezoni për ecje</dt><dd>Qershor – Shtator</dd></div>
+          <div><dt>Qëndrimi</dt><dd>2 – 3 ditë</dd></div>
+          <div><dt>Vendndodhja</dt><dd>Pejë, Kosovë</dd></div>
+        </dl>
+
+        <div class="actions">
+          <button class="button primary" id="rezervo" type="button">
+            Rezervo udhëtimin →
+          </button>
+          <button class="button" id="preferuar" type="button" aria-pressed="false">
+            ♡ Shto në të preferuara
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="places" aria-labelledby="vendet">
+      <div class="places-heading">
+        <h2 id="vendet">Mos i humbisni këto vende</h2>
+        <a class="more" href="https://www.google.com/maps/search/?api=1&amp;query=Rugova+Kosovo">
+          Shiko më shumë →
+        </a>
+      </div>
+
+      <div class="cards">
+        <a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=Rugova+Canyon+Kosovo">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/Rugova_canyon_%28WPWTR17%29.jpg"
+               alt="" loading="lazy">
+          <span>Gryka e Rugovës</span>
+        </a>
+
+        <a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=Boge+Rugove+Kosovo">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/6/65/Boge%2C_Rugova%2C_Kosov%C3%AB.JPG"
+               alt="" loading="lazy">
+          <span>Boga</span>
+        </a>
+
+        <a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=Liqenat+Rugove+Kosovo">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/d/d1/Liqenat_Rugov%C3%AB.jpg"
+               alt="" loading="lazy">
+          <span>Liqenati</span>
+        </a>
+      </div>
+
+    </section>
+  </main>
+
+  <dialog id="rezervimi" aria-labelledby="titulli-rezervimit">
+    <h2 id="titulli-rezervimit">Rezervo udhëtimin</h2>
+    <p>Rezervimet online për Rugovën ende nuk janë të hapura.</p>
+    <form method="dialog">
+      <button class="button" type="submit">Mbylle</button>
+    </form>
+  </dialog>
+
+  <script>
+    const rezervimi = document.getElementById("rezervimi");
+    const preferuar = document.getElementById("preferuar");
+    const celesi = "rugove-preferuar";
+
+    document.getElementById("rezervo").addEventListener("click", () => {
+      rezervimi.showModal();
+    });
+
+    function shfaqPreferencen(ruajtur) {
+      preferuar.setAttribute("aria-pressed", String(ruajtur));
+      preferuar.textContent = ruajtur
+        ? "♥ Hiqe nga të preferuarat"
+        : "♡ Shto në të preferuara";
+    }
+
+    try {
+      shfaqPreferencen(localStorage.getItem(celesi) === "true");
+    } catch {
+      shfaqPreferencen(false);
+    }
+
+    preferuar.addEventListener("click", () => {
+      const ruajtur = preferuar.getAttribute("aria-pressed") === "false";
+      shfaqPreferencen(ruajtur);
+
+      try {
+        localStorage.setItem(celesi, String(ruajtur));
+      } catch {
+        // Zgjedhja mbetet aktive deri në rifreskim.
+      }
+    });
+  </script>
+</body>
+</html>

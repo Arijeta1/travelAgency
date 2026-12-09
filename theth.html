@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Zbulo Thethin, Kishën e Thethit, Ujëvarën e Grunasit dhe Syrin e Kaltër.">
+  <title>Theth | TravelAgency</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: #f8f2e6;
+      color: #103b3f;
+      font: 1rem/1.6 system-ui, sans-serif;
+    }
+
+    main {
+      width: min(1150px, calc(100% - 32px));
+      margin: 24px auto 40px;
+    }
+
+    a {
+      color: #006b60;
+      text-underline-offset: 4px;
+    }
+
+    a:focus-visible {
+      outline: 3px solid #006b60;
+      outline-offset: 4px;
+    }
+
+    .back {
+      display: inline-block;
+      margin-bottom: 20px;
+      font-weight: 700;
+    }
+
+    .hero {
+      display: grid;
+      gap: 24px;
+      align-items: center;
+    }
+
+    .hero-photo {
+      display: block;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      border-radius: 28px;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .tags span {
+      padding: 4px 14px;
+      border-radius: 999px;
+      background: #dce9df;
+      font-weight: 700;
+    }
+
+    h1, h2, .subtitle {
+      font-family: Georgia, serif;
+    }
+
+    h1 {
+      margin: 10px 0 0;
+      font-size: clamp(3.5rem, 7vw, 5rem);
+      line-height: 1;
+    }
+
+    .subtitle {
+      margin: 8px 0 14px;
+      color: #006b60;
+      font-size: clamp(1.5rem, 3vw, 2rem);
+      font-style: italic;
+    }
+
+    .description {
+      max-width: 56ch;
+      font-size: 1.125rem;
+    }
+
+    .facts {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 28px;
+      margin: 22px 0;
+    }
+
+    .facts dt {
+      font-size: 0.9rem;
+    }
+
+    .facts dd {
+      margin: 0;
+      font-weight: 750;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 10px 20px;
+      border-radius: 999px;
+      background: #006b60;
+      color: white;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .places {
+      margin-top: 32px;
+      padding-top: 20px;
+      border-top: 1px solid #b9c9bf;
+    }
+
+    h2 {
+      margin: 0 0 16px;
+      font-size: clamp(1.75rem, 4vw, 2.25rem);
+    }
+
+    .cards {
+      display: grid;
+      gap: 16px;
+    }
+
+    .place {
+      display: block;
+      padding: 20px;
+      border-radius: 18px;
+      background: #dce9df;
+      color: #103b3f;
+      text-decoration: none;
+    }
+
+    .place:hover strong {
+      text-decoration: underline;
+    }
+
+    .place strong {
+      display: block;
+      margin-bottom: 6px;
+      color: #006b60;
+      font-size: 1.125rem;
+    }
+
+    @media (min-width: 720px) {
+      .hero {
+        grid-template-columns: minmax(0, 420px) minmax(0, 1fr);
+        gap: 36px;
+      }
+
+      .hero-photo {
+        aspect-ratio: 1;
+      }
+
+      .cards {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+    .place img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 12px;
+}
+
+.photo-credits {
+  font-size: 0.8rem;
+}
+.button[data-preferuar] {
+  display: inline-block;
+  padding: 11px 20px;
+  border: 1px solid #006b60;
+  border-radius: 999px;
+  background: transparent;
+  color: #006b60;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.button[data-preferuar][aria-pressed="true"] {
+  background: #dce9df;
+}
+  </style>
+</head>
+
+<body>
+  <main>
+    <a class="back" href="destinations.html">← Të gjitha destinacionet</a>
+
+    <section class="hero" aria-labelledby="titulli">
+      <img class="hero-photo" src="assets/images/Theth.avif"
+           alt="Kisha e Thethit mes maleve të gjelbra">
+
+      <div>
+        <div class="tags">
+          <span>Mal</span>
+          <span>Shqipëri</span>
+        </div>
+
+        <h1 id="titulli">Theth</h1>
+        <p class="subtitle">Në zemër të Alpeve Shqiptare.</p>
+        <p class="description">
+          Zbulo shtigjet malore, ujëvarat dhe shtëpitë prej guri
+          në një prej fshatrave më të njohur të veriut të Shqipërisë.
+        </p>
+
+        <dl class="facts">
+          <div>
+            <dt>Sezoni për ecje</dt>
+            <dd>Qershor – Shtator</dd>
+          </div>
+          <div>
+            <dt>Qëndrim i sugjeruar</dt>
+            <dd>2 – 3 ditë</dd>
+          </div>
+          <div>
+            <dt>Vendndodhja</dt>
+            <dd>Shkodër, Shqipëri</dd>
+          </div>
+        </dl>
+
+        <a class="button" href="#vendet">Shiko vendet për vizitë ↓</a>
+        <button class="button" type="button"
+        data-preferuar="theth" aria-pressed="false">
+  ♡ Shto në të preferuara
+</button>
+      </div>
+    </section>
+
+    <section class="places" aria-labelledby="vendet">
+      <h2 id="vendet">Mos i humbisni këto vende</h2>
+
+      <div class="cards">
+  <a class="place"
+     href="https://www.google.com/maps/search/?api=1&amp;query=Theth+Church">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6EX3plstBd3ls4AXcWi6zaNtmUetB8kF-oUs_IpnbOg&s=10"
+         alt="Kisha e Thethit.jpg" loading="lazy">
+    <strong>Kisha e Thethit ↗</strong>
+    Kisha prej guri në zemër të fshatit.
+  </a>
+
+  <a class="place"
+     href="https://www.google.com/maps/search/?api=1&amp;query=Grunas+Waterfall+Theth">
+    <img src="https://www.shutterstock.com/editorial/image-editorial/M7T9A4wfOeTekdx2NTUyMTI=/waterfall-grunas-ujevara-e-grunasit-near-theth-550nw-10022432a.jpg"
+         alt="Ujëvara e Grunasit.jpg" loading="lazy">
+    <strong>Ujëvara e Grunasit ↗</strong>
+    Një shteg nga fshati të çon te ujëvara.
+  </a>
+
+  <a class="place"
+     href="https://www.google.com/maps/search/?api=1&amp;query=Blue+Eye+Theth+Nderlysaj">
+    <img src="https://ak-d.tripcdn.com/images/1mi16424x9a9b5rwg1BE3.jpg?proc=source/trip"
+         alt="Syri i kalter.jpg" loading="lazy">
+    <strong>Syri i Kaltër i Thethit ↗</strong>
+    Pishinë natyrore me ujë të kaltër pranë Ndërlysajt.
+  </a>
+</div>
+
+
+    </section>
+  </main>
+  <script>
+  document.querySelectorAll("[data-preferuar]").forEach((butoni) => {
+    const celesi = `${butoni.dataset.preferuar}-preferuar`;
+
+    function shfaqPreferencen(ruajtur) {
+      butoni.setAttribute("aria-pressed", String(ruajtur));
+      butoni.textContent = ruajtur
+        ? "♥ Hiqe nga të preferuarat"
+        : "♡ Shto në të preferuara";
+    }
+
+    try {
+      shfaqPreferencen(localStorage.getItem(celesi) === "true");
+    } catch {
+      shfaqPreferencen(false);
+    }
+
+    butoni.addEventListener("click", () => {
+      const ruajtur = butoni.getAttribute("aria-pressed") === "false";
+      shfaqPreferencen(ruajtur);
+
+      try {
+        localStorage.setItem(celesi, String(ruajtur));
+      } catch {
+        // Butoni funksionon deri në rifreskim edhe pa ruajtje lokale.
+      }
+    });
+  });
+</script>
+</body>
+</html>
