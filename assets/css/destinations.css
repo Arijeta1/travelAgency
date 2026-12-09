@@ -32,7 +32,7 @@ main button:hover {
 }
 
 main button:focus-visible {
-  outline: 3px solid #00665f;
+  outline: 3px solid #2D3748;
   outline-offset: 3px;
 }
 
@@ -42,7 +42,7 @@ main article {
   margin-top: 24px;
   padding: clamp(16px, 3vw, 24px);
   border-radius: 24px;
-  background: linear-gradient(145deg, #00665f, #102b36);
+  background: linear-gradient(145deg, #2D3748, #102b36);
   color: #fffdf8;
 }
 
@@ -97,7 +97,7 @@ main article h2 {
 }
 .page-label {
   margin: 0 0 12px;
-  color: #00665f;
+  color: #2D3748;
   font-size: 0.8rem;
   font-weight: 700;
   letter-spacing: 0.18em;
@@ -105,7 +105,7 @@ main article h2 {
 }
 
 main h1 em {
-  color: #00665f;
+  color: #2D3748;
 }
 @media (prefers-reduced-motion: no-preference) {
   .destinations-grid article {
@@ -134,7 +134,7 @@ main h1 em {
 }
 
 .destination-filters button:hover {
-  background-color: #00665f;
+  background-color: #2D3748;
   color: white;
 }
 .site-footer {
@@ -187,18 +187,18 @@ main h1 em {
 
 .site-footer-links a[href="#"] {
   padding: 10px 16px;
-  border: 1px solid #005b54;
+  border: 1px solid #2D3748;
   border-radius: 999px;
   text-decoration: none;
 }
 
 .site-footer-links a[href="#"]:hover {
-  background-color: #005b54;
+  background-color: #2D3748;
   color: white;
 }
 
 .site-footer-links a:focus-visible {
-  outline: 2px solid #005b54;
+  outline: 2px solid #2D3748;
   outline-offset: 4px;
 }
 
