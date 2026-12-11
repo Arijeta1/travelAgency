@@ -45,10 +45,10 @@
     <p class="page-label">Destinacionet</p>
   <h1>Zbulo destinacionin tënd <em>të radhës</em></h1>
 <div class="destination-filters">
-  <button type="button">Të gjitha</button>
-  <button type="button">Det</button>
-  <button type="button">Mal</button>
-  <button type="button">Qytet</button>
+  <button type="button" data-filter="all" aria-pressed="true">Të gjitha</button>
+<button type="button" data-filter="det" aria-pressed="false">Det</button>
+<button type="button" data-filter="mal" aria-pressed="false">Mal</button>
+<button type="button" data-filter="qytet" aria-pressed="false">Qytet</button>
   </div>
 <div class="destinations-grid"> 
   <article>
@@ -122,5 +122,6 @@
     </nav>
   </div>
 </footer>
+<script src="assets/js/destinations.js"></script>
 </body>
 </html>
