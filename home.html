@@ -96,6 +96,52 @@
     background-color: white;
     color: #263442;
 }
+/*Section 2*/
+.home-stats {
+    background-color: 	#FBE4E5;
+    border-bottom: 	1px solid #EBC8CD;
+    padding: 48px clamp(20px, 3vw, 56px);
+}
+
+.home-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+    margin: 0;
+}
+
+.home-stat {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.home-stat dd {
+    order: -1;
+    margin: 0;
+    color: 	#2D3748;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(32px, 3.5vw, 46px);
+    font-weight: 700;
+    line-height: 1.1;
+}
+
+.home-stat dt {
+    color: 	#554653;
+    font-family: "Roboto", Arial, sans-serif;
+    font-size: 16px;
+}
+
+@media (max-width: 640px) {
+    .home-stats {
+        padding-block: 32px;
+    }
+
+    .home-stats-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+/* End of section 2 */
 </style>
 
 </head>
@@ -160,6 +206,30 @@
             </a>
         </div>
     </div>
+</section>
+
+<section class="home-stats" aria-label="NextStop Travel statistics">
+    <dl class="home-stats-grid">
+        <div class="home-stat">
+            <dt>Years of experience</dt>
+            <dd>12+</dd>
+        </div>
+
+        <div class="home-stat">
+            <dt>Happy travelers</dt>
+            <dd>4,800</dd>
+        </div>
+
+        <div class="home-stat">
+            <dt>Itineraries</dt>
+            <dd>35</dd>
+        </div>
+
+        <div class="home-stat">
+            <dt>Average rating</dt>
+            <dd>4.9<span aria-hidden="true">★</span></dd>
+        </div>
+    </dl>
 </section>
     
 
