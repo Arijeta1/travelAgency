@@ -142,6 +142,8 @@
     }
 }
 /* End of section 2 */
+
+/* Fillimi i section te destinacioneve*/
 .home-destinations {
     --destination-ink: #2D3748;
     --destination-pink: #FBE4E5;
@@ -332,9 +334,70 @@
         transform: none;
     }
 }
-
-/* Fillimi i section te destinacioneve*/
 /* Fundi i section te destinacioneve*/
+
+/*style per section 3*/
+.home-why {
+    background-color: #2D3748;
+    color: #FFF6F5;
+    padding: clamp(56px, 9vw, 120px) clamp(20px, 4vw, 56px);
+}
+
+.home-why-inner {
+    max-width: 1280px;
+    margin-inline: auto;
+}
+
+.home-why-label {
+    margin: 0 0 16px;
+    color: #FBE4E5;
+    font: 700 13px/1.4 "Roboto", Arial, sans-serif;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+}
+
+.home-why h2 {
+    margin: 0;
+    font: 500 clamp(34px, 5vw, 62px)/1.14 "Playfair Display", Georgia, serif;
+}
+
+.home-why-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(24px, 4vw, 50px);
+    margin-top: clamp(32px, 5vw, 68px);
+}
+
+.home-why-item {
+    border-top: 1px solid rgba(251, 228, 229, 0.28);
+    padding-top: clamp(24px, 3vw, 40px);
+}
+
+.home-why .home-why-icon {
+    display: block;
+    margin-bottom: 24px;
+    color: #FBE4E5;
+    font-size: 38px;
+    line-height: 1;
+}
+
+.home-why-item h3 {
+    margin: 0 0 12px;
+    font: 700 clamp(22px, 2.3vw, 30px)/1.2 "Playfair Display", Georgia, serif;
+}
+
+.home-why-item p {
+    margin: 0;
+    color: #E0DCE3;
+    font: 400 17px/1.65 "Roboto", Arial, sans-serif;
+}
+
+@media (max-width: 700px) {
+    .home-why-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* Fundi i style per section 3*/
 </style>
 
 </head>
@@ -496,6 +559,42 @@
     </div>
 </section>
 <!--Fundi i section te destinacioneve-->
+
+<!--Section 3-->
+<section class="home-why" aria-labelledby="home-why-title">
+    <div class="home-why-inner">
+        <p class="home-why-label">Why NextStop Travel</p>
+        <h2 id="home-why-title">
+            Thoughtfully planned trips.<br>
+            <em>Memories that last.</em>
+        </h2>
+
+        <div class="home-why-grid">
+            <div class="home-why-item">
+                <span class="material-symbols-outlined home-why-icon"
+                      aria-hidden="true">explore</span>
+                <h3>Locally inspired itineraries</h3>
+                <p>Discover local favorites and memorable stops along the way.</p>
+            </div>
+
+            <div class="home-why-item">
+                <span class="material-symbols-outlined home-why-icon"
+                      aria-hidden="true">support_agent</span>
+                <h3>Personal support</h3>
+                <p>One dedicated travel agent helps you from your first inquiry
+                   until you return home.</p>
+            </div>
+
+            <div class="home-why-item">
+                <span class="material-symbols-outlined home-why-icon"
+                      aria-hidden="true">verified_user</span>
+                <h3>Clear pricing</h3>
+                <p>See what’s included in your trip before you book.</p>
+            </div>
+        </div>
+    </div>
+</section>
+<!--Fundi i section 3-->
     
 
 
