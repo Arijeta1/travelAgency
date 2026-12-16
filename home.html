@@ -398,6 +398,141 @@
     }
 }
 /* Fundi i style per section 3*/
+
+/*Fillimi i style per section 4*/
+.home-reviews {
+    --review-ink: #2D3748;
+    --review-pink: #FBE4E5;
+    --review-accent: #9B4663;
+    padding: clamp(56px, 9vw, 120px) clamp(20px, 4vw, 56px);
+    background: #FFF6F5;
+    color: var(--review-ink);
+    font-family: "Roboto", Arial, sans-serif;
+}
+
+.home-reviews-inner {
+    max-width: 1280px;
+    margin-inline: auto;
+}
+
+.home-reviews-label {
+    margin: 0 0 14px;
+    color: var(--review-accent);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+}
+
+.home-reviews h2 {
+    margin: 0;
+    font: 500 clamp(34px, 4.8vw, 62px)/1.12 "Playfair Display", Georgia, serif;
+}
+
+.home-reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(16px, 2.5vw, 32px);
+    margin-top: clamp(28px, 4vw, 56px);
+}
+
+.home-review {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    margin: 0;
+    padding: clamp(22px, 3vw, 40px);
+    border-radius: 28px;
+    background: #FFFDFC;
+    box-shadow: 0 18px 35px rgb(45 55 72 / 12%);
+}
+
+.home-review-stars {
+    margin: 0;
+    color: var(--review-accent);
+    font-size: 21px;
+    letter-spacing: 0.14em;
+    line-height: 1;
+}
+
+.home-review blockquote {
+    margin: 0;
+    font: 500 clamp(20px, 2vw, 27px)/1.35 "Playfair Display", Georgia, serif;
+}
+
+.home-review figcaption {
+    margin-top: auto;
+    color: #605461;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.home-review figcaption strong {
+    color: var(--review-ink);
+}
+
+.home-quote {
+    margin-top: clamp(56px, 9vw, 120px);
+    padding: clamp(52px, 9vw, 120px) clamp(20px, 5vw, 64px);
+    border-radius: clamp(24px, 3vw, 40px);
+    background: var(--review-ink);
+    color: #FFF6F5;
+    text-align: center;
+}
+
+.home-quote h2 {
+    max-width: 850px;
+    margin-inline: auto;
+    font-size: clamp(38px, 6vw, 76px);
+}
+
+.home-quote p {
+    max-width: 550px;
+    margin: 22px auto 0;
+    color: #F4E9EE;
+    font-size: clamp(16px, 2vw, 20px);
+    line-height: 1.6;
+}
+
+.home-quote .home-quote-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 32px;
+    padding: 15px 28px;
+    border-radius: 999px;
+    background: var(--review-pink);
+    color: var(--review-ink);
+    font-weight: 700;
+    text-decoration: none;
+    transition: background-color 180ms ease;
+}
+
+.home-quote .home-quote-link:hover {
+    background: #FFF6F5;
+}
+
+.home-quote-link:focus-visible {
+    outline: 2px solid #FFF6F5;
+    outline-offset: 5px;
+}
+
+#ContactUs {
+    scroll-margin-top: 90px;
+}
+
+@media (max-width: 760px) {
+    .home-reviews-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .home-quote .home-quote-link {
+        transition: none;
+    }
+}
+/* Fundi i style per section 4*/
 </style>
 
 </head>
@@ -428,7 +563,7 @@
             </li>
         </ul>
      
-        <button class="btn-kerko-oferte">Browse Offers</button>
+        <a href="#ContactUs"><button class="btn-kerko-oferte">Request a Quote</button></a>
 
     </nav>
 </header>
@@ -589,14 +724,59 @@
                 <span class="material-symbols-outlined home-why-icon"
                       aria-hidden="true">verified_user</span>
                 <h3>Clear pricing</h3>
-                <p>See what’s included in your trip before you book.</p>
+                <p>See what's included in your trip before you book.</p>
             </div>
         </div>
     </div>
 </section>
 <!--Fundi i section 3-->
+
+<!--Fillimi i section 4-->
+<section class="home-reviews" aria-labelledby="home-reviews-title">
+    <div class="home-reviews-inner">
+        <p class="home-reviews-label">Our travelers</p>
+        <h2 id="home-reviews-title">What our travelers say</h2>
+
+        <div class="home-reviews-grid">
+            <figure class="home-review">
+                <p class="home-review-stars">
+                    <span role="img" aria-label="5 out of 5 stars">★★★★★</span>
+                </p>
+                <blockquote>“We would never have found those coves on our own. Every detail was just right.”</blockquote>
+                <figcaption><strong>Elira M.</strong> · Albanian Riviera</figcaption>
+            </figure>
+
+            <figure class="home-review">
+                <p class="home-review-stars">
+                    <span role="img" aria-label="5 out of 5 stars">★★★★★</span>
+                </p>
+                <blockquote>“The guesthouse, the food, the guide. Everything felt authentic. We’ll definitely be back.”</blockquote>
+                <figcaption><strong>Arben &amp; Teuta</strong> · Albanian Alps &amp; Theth</figcaption>
+            </figure>
+
+            <figure class="home-review">
+                <p class="home-review-stars">
+                    <span role="img" aria-label="5 out of 5 stars">★★★★★</span>
+                </p>
+                <blockquote>“The trip was well organized, and the team answered every question right away.”</blockquote>
+                <figcaption><strong>Marco R.</strong> · Kotor &amp; Budva</figcaption>
+            </figure>
+        </div>
+
+        <section class="home-quote" aria-labelledby="home-quote-title">
+            <h2 id="home-quote-title">Ready for <em>your next trip?</em></h2>
+            <p>Tell us where you'd like to go and when, and we'll put together a personalized quote.</p>
+            <a class="home-quote-link" href="#ContactUs">
+                Request a Quote <span aria-hidden="true">→</span>
+            </a>
+        </section>
+    </div>
+</section>
+<!--Fundi i section 4-->
     
-
-
+<!--Pjesa e javascript-->
+<script>
+   
+</script>
 </body>
 </html>
