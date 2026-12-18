@@ -82,6 +82,7 @@ html {
 
 .nav-link.active {
     color: #FBE4E5;
+    border-bottom: 2px solid #9B4663;
 }
 
 .btn-kerko-oferte {
