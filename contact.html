@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Contact NextStop Travel and plan a personalized trip through Albania and the Balkans.">
+    <title>Contact Us | NextStop Travel</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;1,500&amp;family=Roboto:wght@400;500;700&amp;display=swap">
+    <link rel="stylesheet" href="assets/css/contact.css">
+</head>
+<body>
+<header class="header">
+    <nav class="navbar" aria-label="Main">
+        <a href="home.html" class="logo">NextStop<span id="logo">TRAVEL</span></a>
+        <ul class="nav-menu">
+            <li class="nav-item"><a class="nav-link" href="home.html">Home Page</a></li>
+            <li class="nav-item"><a class="nav-link" href="destinations.html">Destinations</a></li>
+            <li class="nav-item"><a class="nav-link" href="home.html#home-why-title">About Us</a></li>
+            <li class="nav-item"><a class="nav-link active" href="contact.html" aria-current="page">Contact Us</a></li>
+        </ul>
+        <a class="btn-kerko-oferte" href="#quote">Request a Quote</a>
+    </nav>
+</header>
+<main>
+    <section aria-labelledby="title">
+        <p class="eyebrow">Contact</p>
+        <h1 id="title">Let’s plan<br>your trip<br><em>together.</em></h1>
+        <p class="intro">Tell us where you’d like to go and when. Our team can tailor a quote to your plans, with no obligation.</p>
+        <address>
+            <span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 3h4l2 5-3 2q2 5 7 7l2-3 5 2v4q0 2-4 1Q5 19 3 7q-1-4 1-4Z"/></svg>+383 4X XXX XXX</span>
+            <a href="mailto:info@example.com"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg>info@example.com</a>
+            <span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Rr. e Durrësit, Tiranë</span>
+        </address>
+    </section>
+    <form id="quote" aria-labelledby="quote-title">
+        <h2 id="quote-title">Request a Quote</h2>
+        <label>Full name
+            <input name="name" autocomplete="name" placeholder="e.g. Ana Hoxha" required pattern=".*\S.*">
+        </label>
+        <label>Email
+            <input type="email" name="email" autocomplete="email" placeholder="ana@email.com" required>
+        </label>
+        <label>Phone (optional)
+            <input type="tel" name="phone" autocomplete="tel" placeholder="+383 …">
+        </label>
+        <label>Destination
+            <select name="destination" required>
+                <option value="">Choose…</option>
+                <option>Ksamil</option>
+                <option>Theth</option>
+                <option>Rugova</option>
+                <option>Ulqin</option>
+                <option>Tetova</option>
+                <option>Prizren</option>
+            </select>
+        </label>
+        <label>Departure date
+            <input type="date" name="departure" required>
+        </label>
+        <label>Travelers
+            <input type="number" name="travelers" min="1" value="2" required>
+        </label>
+        <label class="wide">Message (optional)
+            <textarea name="message" rows="4" placeholder="Tell us about your budget, hotels, activities…"></textarea>
+        </label>
+        <button type="button" class="btn-kerko-oferte wide" disabled>Send request
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m2 10 20-8-8 20-4-8-8-4Zm8 4L22 2"/></svg>
+        </button>
+    </form>
+</main>
+<footer lang="sq" class="site-footer">
+  <div class="site-footer-inner">
+    <div>
+      <p class="site-footer-brand">TravelAgency</p>
+      <p class="site-footer-description">
+        Zbulo bregdetin, malet dhe qytetet e trevave shqiptare.
+      </p>
+    </div>
+
+    <nav class="site-footer-links" aria-label="Lidhjet në fund të faqes">
+      <a href="index.html">Faqja kryesore</a>
+      <a href="#">Kthehu lart ↑</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

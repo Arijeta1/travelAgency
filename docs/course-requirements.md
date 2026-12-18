@@ -5,13 +5,13 @@ Based on the professor's *Kerkesat_Projektit_2026.pdf*, pages 3–6. The example
 ## Main site
 
 - [ ] Build a homepage and at least four functional pages using HTML, CSS, and JavaScript.
-- [ ] Use semantic landmarks, logical headings, forms, tables, lists, links, and images. Use the Trip Finder questionnaire and the Compare page to demonstrate forms and tables.
+- [ ] Use semantic landmarks, logical headings, forms, tables, lists, links, and images. Demonstrate forms with the quote request on Contact Us and tables on the planned Compare page.
 - [ ] Include page titles, meta descriptions, image alt text, form labels, and keyboard navigation.
 - [ ] Demonstrate backgrounds, colors, images, gradients, typography, and the box model. Use Grid and Flexbox, pseudo-classes, transitions, transforms, and keyframe animations.
 - [ ] Make the site usable on mobile, tablet, and desktop, with visible hover and focus states.
 - [ ] Demonstrate form validation, DOM updates, arrays, functions, objects, and event handling. Show clear success and error feedback.
 - [ ] Demonstrate `map`, `filter`, `reduce`, callbacks, `setTimeout`, and date and string handling.
-- [ ] Use at least one JavaScript library for a main-site interaction. A jQuery disclosure for recommendation details is one option.
+- [ ] Use at least one JavaScript library for a main-site interaction. A jQuery disclosure for destination details is one option.
 - [ ] Test in at least two browsers and record the results.
 
 ## Separate React exercise
