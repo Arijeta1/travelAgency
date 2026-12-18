@@ -6,6 +6,7 @@
   <meta name="description" content="Zbulo Rugovën, Grykën e Rugovës, Bogën dhe Liqenatin.">
   <title>Rugovë | TravelAgency</title>
 
+  <link rel="stylesheet" href="css/style.css">
   <style>
     * { box-sizing: border-box; }
 
@@ -202,7 +203,20 @@
     }
   </style>
 </head>
-<body>
+<body id="top" class="destination-page">
+  <header class="header" lang="en">
+    <nav class="navbar" aria-label="Main navigation">
+      <a href="home.html" class="logo">NextStop<span id="logo">TRAVEL</span></a>
+      <ul class="nav-menu">
+        <li><a href="home.html" class="nav-link">Home Page</a></li>
+        <li><a href="destinations.html" class="nav-link active" aria-current="location">Destinations</a></li>
+        <li><a href="aboutus.html" class="nav-link">About Us</a></li>
+        <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+      </ul>
+      <a class="btn-kerko-oferte" href="contact.html#quote">Request a Quote</a>
+    </nav>
+  </header>
+
   <main>
     <a class="back" href="destinations.html">← Të gjitha destinacionet</a>
 
@@ -266,6 +280,55 @@
 
     </section>
   </main>
+
+  <footer lang="en" class="nextstop-footer">
+      <div class="nextstop-footer__inner">
+          <div class="nextstop-footer__grid">
+              <div class="nextstop-footer__brand">
+                  <a class="nextstop-footer__logo" href="home.html">
+                      NextStop Travel
+                  </a>
+                  <p>
+                      Explore the Balkans with thoughtfully planned trips,
+                      from the Albanian Riviera to the mountains of Rugova.
+                  </p>
+              </div>
+
+              <nav class="nextstop-footer__group" aria-label="Footer destinations">
+                  <h2>Destinations</h2>
+                  <ul>
+                      <li><a href="ksamil.html">Ksamil</a></li>
+                      <li><a href="theth.html">Theth</a></li>
+                      <li><a href="rugove.html">Rugova</a></li>
+                      <li><a href="ulqin.html">Ulcinj</a></li>
+                      <li><a href="prizren.html">Prizren</a></li>
+                      <li><a href="tetove.html">Tetovë</a></li>
+                      <li><a href="destinations.html">All Destinations</a></li>
+                  </ul>
+              </nav>
+
+              <div class="nextstop-footer__group">
+                  <h2>Contact</h2>
+                  <p>Have a question or want to plan a trip?</p>
+                  <a class="nextstop-footer__contact" href="contact.html">
+                      Contact Us <span aria-hidden="true">→</span>
+                  </a>
+              </div>
+          </div>
+
+          <div class="nextstop-footer__bottom">
+              <p>&copy; 2026 NextStop Travel. All rights reserved.</p>
+
+              <nav class="nextstop-footer__actions" aria-label="Footer shortcuts">
+                  <a href="home.html">Home</a>
+                  <a class="nextstop-footer__top" href="#top">
+                      Back to Top <span aria-hidden="true">↑</span>
+                  </a>
+              </nav>
+
+          </div>
+      </div>
+  </footer>
 
   <dialog id="rezervimi" aria-labelledby="titulli-rezervimit">
     <h2 id="titulli-rezervimit">Rezervo udhëtimin</h2>
