@@ -14,7 +14,6 @@ main a:hover { text-decoration: underline; }
 :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
 
 .navbar .btn-kerko-oferte { text-decoration: none; }
-.nav-link.active { border-bottom: 2px solid var(--accent); }
 
 @media (max-width: 60rem) {
     .navbar {
