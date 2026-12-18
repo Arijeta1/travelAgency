@@ -1,11 +1,15 @@
+
 <!DOCTYPE html>
 <html lang="sq">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ksamil | TravelAgency</title>
+
   <style>
-    * { box-sizing: border-box; }
+    * {
+      box-sizing: border-box;
+    }
 
     body {
       margin: 0;
@@ -19,17 +23,16 @@
       margin: 20px auto 36px;
     }
 
-    a { color: inherit; }
-
-    .back, .more {
-      color: #006b60;
-      font-weight: 700;
-      text-decoration: none;
+    a {
+      color: inherit;
     }
 
     .back {
       display: inline-block;
       margin: 0 0 18px 12px;
+      color: #006b60;
+      font-weight: 700;
+      text-decoration: none;
     }
 
     .hero {
@@ -60,7 +63,9 @@
       font-weight: 650;
     }
 
-    h1, h2, .subtitle { font-family: Georgia, serif; }
+    h1, h2, .subtitle {
+      font-family: Georgia, serif;
+    }
 
     h1 {
       margin: 8px 0 0;
@@ -96,11 +101,26 @@
       margin: 24px 0 30px;
     }
 
-    .facts div { padding: 0 14px; }
-    .facts div:first-child { padding-left: 0; }
-    .facts div + div { border-left: 1px solid #c9d3ca; }
-    .facts dt { font-size: 0.9rem; }
-    .facts dd { margin: 2px 0 0; font-weight: 750; }
+    .facts div {
+      padding: 0 14px;
+    }
+
+    .facts div:first-child {
+      padding-left: 0;
+    }
+
+    .facts div + div {
+      border-left: 1px solid #c9d3ca;
+    }
+
+    .facts dt {
+      font-size: 0.9rem;
+    }
+
+    .facts dd {
+      margin: 2px 0 0;
+      font-weight: 750;
+    }
 
     .button {
       display: inline-block;
@@ -121,7 +141,11 @@
       box-shadow: 0 6px 12px #103b3f26;
     }
 
-    .button[aria-pressed="true"] { background: #dce9df; }
+    .button[aria-pressed="true"] {
+      background: #dce9df;
+    }
+
+    /* Seksioni i vendeve */
 
     .places {
       margin-top: 32px;
@@ -130,12 +154,7 @@
     }
 
     .places-heading {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: baseline;
-      justify-content: space-between;
-      gap: 8px 20px;
-      margin-bottom: 16px;
+      margin-bottom: 24px;
     }
 
     h2 {
@@ -150,34 +169,60 @@
     }
 
     .place {
-      position: relative;
       display: block;
-      overflow: hidden;
-      min-height: 185px;
-      border-radius: 18px;
+      padding: 20px;
+      border-radius: 20px;
       background: #dce9df;
+      text-decoration: none;
+      color: #103b3f;
+      transition: transform 0.25s ease,
+                  box-shadow 0.25s ease;
     }
 
     .place img {
       display: block;
       width: 100%;
-      height: 100%;
-      min-height: 185px;
-      aspect-ratio: 2 / 1;
+      aspect-ratio: 1.6 / 1;
       object-fit: cover;
+      border-radius: 12px;
     }
 
-    .place span {
-      position: absolute;
-      bottom: 14px;
-      left: 14px;
-      right: 14px;
-      width: fit-content;
-      padding: 5px 12px;
-      border-radius: 999px;
-      background: #fffaf0;
+    .place h3 {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin: 15px 0 8px;
+      color: #006b60;
+      font-size: 1.2rem;
       font-weight: 700;
     }
+
+    .place p {
+      margin: 0;
+      font-size: 1.05rem;
+      line-height: 1.6;
+    }
+
+    /* Shigjeta e lokacionit */
+
+    .arrow {
+      display: inline-block;
+      width: 15px;
+      height: 15px;
+      flex-shrink: 0;
+      transition: transform 0.2s ease;
+    }
+
+    .place:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px #103b3f15;
+    }
+
+    .place:hover .arrow {
+      transform: translate(3px, -3px);
+    }
+
+    /* Dritarja e rezervimit */
 
     dialog {
       width: min(440px, calc(100% - 32px));
@@ -188,88 +233,240 @@
       color: #103b3f;
     }
 
-    dialog::backdrop { background: #103b3f80; }
+    dialog::backdrop {
+      background: #103b3f80;
+    }
+
+    /* Pershtatja per telefon */
 
     @media (max-width: 760px) {
-      .hero { grid-template-columns: 1fr; gap: 22px; }
-      .hero-photo { aspect-ratio: 4 / 3; }
-      .cards { grid-template-columns: 1fr; }
+      .hero {
+        grid-template-columns: 1fr;
+        gap: 22px;
+      }
+
+      .hero-photo {
+        aspect-ratio: 4 / 3;
+      }
+
+      .cards {
+        grid-template-columns: 1fr;
+      }
     }
   </style>
 </head>
+
 <body>
+
   <main>
-    <a class="back" href="destinations.html">← Të gjitha destinacionet</a>
+
+    <a class="back" href="destinations.html">
+      ← Të gjitha destinacionet
+    </a>
 
     <section class="hero" aria-labelledby="titulli">
-      <img class="hero-photo" src="assets/images/ksamil.jpg"
+
+      <img class="hero-photo"
+           src="assets/images/ksamil.jpg"
            alt="Bregdeti i Ksamilit">
 
       <div>
-        <div class="tags"><span>Det</span><span>Shqipëri</span></div>
+
+        <div class="tags">
+          <span>Det</span>
+          <span>Shqipëri</span>
+        </div>
+
         <h1 id="titulli">Ksamil</h1>
-        <p class="subtitle">Arratisje drejt parajsës.</p>
+
+        <p class="subtitle">
+          Arratisje drejt parajsës.
+        </p>
+
         <p class="description">
-          Shijo plazhet me ujë kristalor, ishujt e vegjël dhe perëndimet
-          e diellit në jug të Shqipërisë.
+          Shijo plazhet me ujë kristalor, ishujt e vegjël
+          dhe perëndimet e diellit në jug të Shqipërisë.
         </p>
 
         <dl class="facts">
-          <div><dt>Koha ideale</dt><dd>Maj – Shtator</dd></div>
-          <div><dt>Qëndrimi</dt><dd>3 – 5 ditë</dd></div>
-          <div><dt>Vendndodhja</dt><dd>Sarandë, Shqipëri</dd></div>
+
+          <div>
+            <dt>Koha ideale</dt>
+            <dd>Maj – Shtator</dd>
+          </div>
+
+          <div>
+            <dt>Qëndrimi</dt>
+            <dd>3 – 5 ditë</dd>
+          </div>
+
+          <div>
+            <dt>Vendndodhja</dt>
+            <dd>Sarandë, Shqipëri</dd>
+          </div>
+
         </dl>
 
         <div class="actions">
-          <button class="button primary" id="rezervo" type="button">
+
+          <button class="button primary"
+                  id="rezervo"
+                  type="button">
             Rezervo udhëtimin →
           </button>
-          <button class="button" id="preferuar" type="button" aria-pressed="false">
+
+          <button class="button"
+                  id="preferuar"
+                  type="button"
+                  aria-pressed="false">
             ♡ Shto në të preferuara
           </button>
+
         </div>
+
       </div>
+
     </section>
 
+    <!-- Vendet qe duhen vizituar -->
+
     <section class="places" aria-labelledby="vendet">
+
       <div class="places-heading">
         <h2 id="vendet">Mos i humbisni këto vende</h2>
-        <a class="more" href="https://www.google.com/maps/search/?api=1&query=Ksamil">
-          Shiko më shumë →
-        </a>
       </div>
 
       <div class="cards">
-        <a class="place" href="https://www.google.com/maps/search/?api=1&query=Ishujt+e+Ksamilit">
-          <img src="assets/images/ishujt-ksamil.jpg" alt=""
+
+        <!-- Ishujt e Ksamilit -->
+
+        <a class="place"
+           href="https://www.google.com/maps/search/?api=1&query=Ksamil+Islands+Albania"
+           target="_blank"
+           rel="noopener noreferrer">
+
+          <img src="assets/images/ishujt-ksamil.jpg"
+               alt="Ishujt e Ksamilit"
                onerror="this.onerror=null; this.src='assets/images/ksamil.jpg';">
-          <span>Ishujt e Ksamilit</span>
+
+          <h3>
+            Ishujt e Ksamilit
+
+            <svg class="arrow"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="1.8"
+                 stroke-linecap="round"
+                 stroke-linejoin="round"
+                 aria-hidden="true">
+              <path d="M7 17L17 7M7 7H17V17"/>
+            </svg>
+
+          </h3>
+
+          <p>
+            Ishuj të vegjël të rrethuar nga ujërat
+            e kristalta të detit Jon.
+          </p>
+
         </a>
 
-        <a class="place" href="https://www.expoaus.org/upload/userfiles/images/Butrinti.jpg">
-          <img src="assets/images/Butrinti.jpg" alt=""
-               onerror="this.onerror=null; this.hidden=true;">
-          <span>Parku i Butrintit</span>
+        <!-- Parku i Butrintit -->
+
+        <a class="place"
+           href="https://www.google.com/maps/search/?api=1&query=Butrint+National+Park+Albania"
+           target="_blank"
+           rel="noopener noreferrer">
+
+          <img src="https://ambasadat.gov.al/belgium/wp-content/uploads/sites/5/2024/11/Butrint-National-Park.jpg"
+               alt="Parku i Butrintit">
+
+          <h3>
+            Parku i Butrintit
+
+            <svg class="arrow"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="1.8"
+                 stroke-linecap="round"
+                 stroke-linejoin="round"
+                 aria-hidden="true">
+              <path d="M7 17L17 7M7 7H17V17"/>
+            </svg>
+
+          </h3>
+
+          <p>
+            Qytet antik me monumente historike
+            dhe natyrë të pasur.
+          </p>
+
         </a>
 
-        <a class="place" href="https://cdn.himara.net/images/beaches/pulebardha-beach/01.webp">
-          <img src="assets/images/plazhi i pulebardhes.webp" alt=""
-               onerror="this.onerror=null; this.hidden=true;">
-          <span>Plazhi i Pulëbardhës</span>
+        <!-- Plazhi i Pulebardhes -->
+
+        <a class="place"
+           href="https://www.google.com/maps/search/?api=1&query=Pulebardha+Beach+Albania"
+           target="_blank"
+           rel="noopener noreferrer">
+
+          <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0b/b4/7d/31/stupendo.jpg?w=900&h=-1&s=1"
+               alt="Plazhi i Pulëbardhës">
+
+          <h3>
+            Plazhi i Pulëbardhës
+
+            <svg class="arrow"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="1.8"
+                 stroke-linecap="round"
+                 stroke-linejoin="round"
+                 aria-hidden="true">
+              <path d="M7 17L17 7M7 7H17V17"/>
+            </svg>
+
+          </h3>
+
+          <p>
+            Plazh me ujë të kaltër, i rrethuar
+            nga shkëmbinjtë dhe natyra.
+          </p>
+
         </a>
+
       </div>
+
     </section>
+
   </main>
 
-  <dialog id="rezervimi" aria-labelledby="titulli-rezervimit">
-    <h2 id="titulli-rezervimit">Rezervo udhëtimin</h2>
-    <p>Rezervimet online për Ksamilin ende nuk janë të hapura.</p>
+  <!-- Rezervimi -->
+
+  <dialog id="rezervimi"
+          aria-labelledby="titulli-rezervimit">
+
+    <h2 id="titulli-rezervimit">
+      Rezervo udhëtimin
+    </h2>
+
+    <p>
+      Rezervimet online për Ksamilin ende nuk janë të hapura.
+    </p>
+
     <form method="dialog">
-      <button class="button" type="submit">Mbylle</button>
+      <button class="button" type="submit">
+        Mbylle
+      </button>
     </form>
+
   </dialog>
 
   <script>
+
     const rezervimi = document.querySelector("#rezervimi");
     const preferuar = document.querySelector("#preferuar");
 
@@ -278,27 +475,41 @@
     });
 
     function shfaqPreferencen(ruajtur) {
+
       preferuar.setAttribute("aria-pressed", String(ruajtur));
+
       preferuar.textContent = ruajtur
         ? "♥ Hiqe nga të preferuarat"
         : "♡ Shto në të preferuara";
+
     }
 
     try {
-      shfaqPreferencen(localStorage.getItem("ksamil-preferuar") === "true");
+      shfaqPreferencen(
+        localStorage.getItem("ksamil-preferuar") === "true"
+      );
     } catch {
-      // Butoni funksionon edhe kur shfletuesi nuk lejon ruajtjen lokale.
+      // Butoni funksionon edhe pa ruajtje lokale.
     }
 
     preferuar.addEventListener("click", () => {
-      const ruajtur = preferuar.getAttribute("aria-pressed") === "false";
+
+      const ruajtur =
+        preferuar.getAttribute("aria-pressed") === "false";
+
       shfaqPreferencen(ruajtur);
 
       try {
-        localStorage.setItem("ksamil-preferuar", String(ruajtur));
+        localStorage.setItem(
+          "ksamil-preferuar",
+          String(ruajtur)
+        );
       } catch {
       }
+
     });
+
   </script>
+
 </body>
 </html>
