@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="sq">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Zbulo Rugovën, Grykën e Rugovës, Bogën dhe Liqenatin.">
-  <title>Rugovë | TravelAgency</title>
+  <meta name="description" content="Explore Rugova, Rugova Canyon, Boga and Lake Liqenat.">
+  <title>Rugova | TravelAgency</title>
 
   <link rel="stylesheet" href="css/style.css">
   <style>
@@ -184,17 +184,6 @@
 
     .credits { font-size: 0.8rem; }
 
-    dialog {
-      width: min(440px, calc(100% - 32px));
-      padding: 24px;
-      border: 0;
-      border-radius: 20px;
-      background: #f8f2e6;
-      color: #103b3f;
-    }
-
-    dialog::backdrop { background: #103b3f80; }
-
     @media (max-width: 760px) {
       .hero { grid-template-columns: 1fr; gap: 22px; }
       .hero-photo { aspect-ratio: 4 / 3; }
@@ -218,33 +207,30 @@
   </header>
 
   <main>
-    <a class="back" href="destinations.html">← Të gjitha destinacionet</a>
+    <a class="back" href="destinations.html">← All destinations</a>
 
     <section class="hero" aria-labelledby="titulli">
       <img class="hero-photo" src="All%20Images/images%20Details/rugova.jpg"
-           alt="Pamje e maleve të Rugovës">
+           alt="View of the Rugova Mountains">
 
       <div>
-        <div class="tags"><span>Mal</span><span>Kosovë</span></div>
-        <h1 id="titulli">Rugovë</h1>
-        <p class="subtitle">Nga gryka e thellë te liqenet malore.</p>
+        <div class="tags"><span>Mountains</span><span>Kosovo</span></div>
+        <h1 id="titulli">Rugova</h1>
+        <p class="subtitle">From a deep canyon to mountain lakes.</p>
         <p class="description">
-          Ndiqe rrugën nga Peja nëpër Grykën e Rugovës, ndalu në Bogë
-          dhe zbulo shtigjet që të çojnë drejt Liqenatit.
+          Follow the road from Peja through Rugova Canyon, stop in Boga and explore the trails to Lake Liqenat.
         </p>
 
         <dl class="facts">
-          <div><dt>Sezoni për ecje</dt><dd>Qershor – Shtator</dd></div>
-          <div><dt>Qëndrimi</dt><dd>2 – 3 ditë</dd></div>
-          <div><dt>Vendndodhja</dt><dd>Pejë, Kosovë</dd></div>
+          <div><dt>Hiking season</dt><dd>June – September</dd></div>
+          <div><dt>Length of stay</dt><dd>2 – 3 days</dd></div>
+          <div><dt>Location</dt><dd>Pejë, Kosovo</dd></div>
         </dl>
 
         <div class="actions">
-          <button class="button primary" id="rezervo" type="button">
-            Rezervo udhëtimin →
-          </button>
+          <a class="button primary" href="#vendet">See places to visit ↓</a>
           <button class="button" id="preferuar" type="button" aria-pressed="false">
-            ♡ Shto në të preferuara
+            ♡ Add to favorites
           </button>
         </div>
       </div>
@@ -252,9 +238,9 @@
 
     <section class="places" aria-labelledby="vendet">
       <div class="places-heading">
-        <h2 id="vendet">Mos i humbisni këto vende</h2>
+        <h2 id="vendet">Places you shouldn’t miss</h2>
         <a class="more" href="https://www.google.com/maps/search/?api=1&amp;query=Rugova+Kosovo">
-          Shiko më shumë →
+          See more →
         </a>
       </div>
 
@@ -262,7 +248,7 @@
         <a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=Rugova+Canyon+Kosovo">
           <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/Rugova_canyon_%28WPWTR17%29.jpg"
                alt="" loading="lazy">
-          <span>Gryka e Rugovës</span>
+          <span>Rugova Canyon</span>
         </a>
 
         <a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=Boge+Rugove+Kosovo">
@@ -274,7 +260,7 @@
         <a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=Liqenat+Rugove+Kosovo">
           <img src="https://upload.wikimedia.org/wikipedia/commons/d/d1/Liqenat_Rugov%C3%AB.jpg"
                alt="" loading="lazy">
-          <span>Liqenati</span>
+          <span>Lake Liqenat</span>
         </a>
       </div>
 
@@ -328,28 +314,15 @@
       </div>
   </footer>
 
-  <dialog id="rezervimi" aria-labelledby="titulli-rezervimit">
-    <h2 id="titulli-rezervimit">Rezervo udhëtimin</h2>
-    <p>Rezervimet online për Rugovën ende nuk janë të hapura.</p>
-    <form method="dialog">
-      <button class="button" type="submit">Mbylle</button>
-    </form>
-  </dialog>
-
   <script>
-    const rezervimi = document.getElementById("rezervimi");
     const preferuar = document.getElementById("preferuar");
     const celesi = "rugove-preferuar";
-
-    document.getElementById("rezervo").addEventListener("click", () => {
-      rezervimi.showModal();
-    });
 
     function shfaqPreferencen(ruajtur) {
       preferuar.setAttribute("aria-pressed", String(ruajtur));
       preferuar.textContent = ruajtur
-        ? "♥ Hiqe nga të preferuarat"
-        : "♡ Shto në të preferuara";
+        ? "♥ Remove from favorites"
+        : "♡ Add to favorites";
     }
 
     try {

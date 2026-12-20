@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="sq">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Zbulo Ulqinin, Kalanë, Plazhin e Madh dhe Adën e Bunës.">
-  <title>Ulqin | TravelAgency</title>
+  <meta name="description" content="Explore Ulcinj, its fortress, Long Beach and Ada Bojana.">
+  <title>Ulcinj | TravelAgency</title>
 
   <link rel="stylesheet" href="css/style.css">
   <style>
@@ -195,59 +195,57 @@
   </header>
 
   <main>
-    <a class="back" href="destinations.html">← Të gjitha destinacionet</a>
+    <a class="back" href="destinations.html">← All destinations</a>
    
     <section class="hero" aria-labelledby="titulli">
       <img class="hero-photo" src="https://i.ytimg.com/vi/hS4MY3KcA8I/maxresdefault.jpg"
-           alt="Pamje e Ulqinit dhe bregdetit të Adriatikut">
+           alt="View of Ulcinj and the Adriatic coast">
 
       <div>
         <div class="tags">
-          <span>Det</span>
-          <span>Mali i Zi</span>
+          <span>Coast</span>
+          <span>Montenegro</span>
         </div>
 
-        <h1 id="titulli">Ulqin</h1>
-        <p class="subtitle">Nga Kalaja te rëra e Adriatikut.</p>
+        <h1 id="titulli">Ulcinj</h1>
+        <p class="subtitle">From the fortress to the sandy Adriatic shore.</p>
         <p class="description">
-          Shëtit nëpër rrugicat e qytetit të vjetër, kalo një ditë
-          në Plazhin e Madh dhe vizito Adën e Bunës, aty ku lumi
-          takohet me detin.
+          Wander through the narrow streets of the old town, spend a day at Long Beach and visit Ada Bojana, where the river meets the sea.
         </p>
 
         <dl class="facts">
           <div>
-            <dt>Sezoni i plazhit</dt>
-            <dd>Qershor – Shtator</dd>
+            <dt>Beach season</dt>
+            <dd>June – September</dd>
           </div>
           <div>
-            <dt>Qëndrimi i sugjeruar</dt>
-            <dd>2 – 4 ditë</dd>
+            <dt>Suggested stay</dt>
+            <dd>2 – 4 days</dd>
           </div>
           <div>
-            <dt>Vendndodhja</dt>
-            <dd>Ulqin, Mali i Zi</dd>
+            <dt>Location</dt>
+            <dd>Ulcinj, Montenegro</dd>
           </div>
         </dl>
 
-        <a class="button" href="#vendet">Shiko vendet për vizitë ↓</a>
+        <a class="button" href="#vendet">See places to visit ↓</a>
         <button class="button" type="button"
-        data-preferuar="theth" aria-pressed="false">
-  ♡ Shto në të preferuara
+        data-preferuar="ulqin" aria-pressed="false">
+  ♡ Add to favorites
 </button>
       </div>
     </section>
 
     <section class="places" aria-labelledby="vendet">
-      <h2 id="vendet">Mos i humbisni këto vende</h2>
+      <h2 id="vendet">Places you shouldn’t miss</h2>
 
       <div class="cards">
         <a class="place"
            href="https://www.google.com/maps/search/?api=1&amp;query=Ulcinj+Old+Town">
           <img src="https://upload.wikimedia.org/wikipedia/commons/d/da/Panorama_of_Ulcinj_in_Montenegro_%282%29.jpg?utm_source=sq.wikipedia.org&utm_campaign=index&utm_content=original" alt="" loading="lazy">
           <span class="place-text">
-            <strong>Kalaja e Ulqinit ↗</strong>
-            Rrugica prej guri dhe pamje mbi det nga qyteti i vjetër.
+            <strong>Ulcinj Fortress ↗</strong>
+            Stone lanes and sea views in the old town.
           </span>
         </a>
 
@@ -255,8 +253,8 @@
            href="https://www.google.com/maps/search/?api=1&amp;query=Velika+Plaza+Ulcinj">
           <img src="https://gdb.rferl.org/4c658318-5553-46c8-a5f2-08dd4a814ce6_w408_r1.jpg" alt="" loading="lazy">
           <span class="place-text">
-            <strong>Plazhi i Madh ↗</strong>
-            Një breg i gjatë me rërë, në jug të qytetit.
+            <strong>Long Beach ↗</strong>
+            A long stretch of sand south of town.
           </span>
         </a>
 
@@ -264,8 +262,8 @@
            href="https://www.google.com/maps/search/?api=1&amp;query=Ada+Bojana+Ulcinj">
           <img src="https://cdn.sanity.io/images/ojhw1baz/production/745e4b7edf8b68cc8142f8c0b6b8e3c336593a68-1200x800.jpg" alt="" loading="lazy">
           <span class="place-text">
-            <strong>Ada e Bunës ↗</strong>
-            Ishulli në grykëderdhjen e Bunës, buzë Adriatikut.
+            <strong>Ada Bojana ↗</strong>
+            An island where the Bojana River flows into the Adriatic.
           </span>
         </a>
       </div>
@@ -325,8 +323,8 @@
     function shfaqPreferencen(ruajtur) {
       butoni.setAttribute("aria-pressed", String(ruajtur));
       butoni.textContent = ruajtur
-        ? "♥ Hiqe nga të preferuarat"
-        : "♡ Shto në të preferuara";
+        ? "♥ Remove from favorites"
+        : "♡ Add to favorites";
     }
 
     try {

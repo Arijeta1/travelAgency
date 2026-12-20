@@ -1,6 +1,6 @@
 
 <!DOCTYPE html>
-<html lang="sq">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -223,21 +223,6 @@
       transform: translate(3px, -3px);
     }
 
-    /* Dritarja e rezervimit */
-
-    dialog {
-      width: min(440px, calc(100% - 32px));
-      border: 0;
-      border-radius: 20px;
-      padding: 24px;
-      background: #f8f2e6;
-      color: #103b3f;
-    }
-
-    dialog::backdrop {
-      background: #103b3f80;
-    }
-
     /* Pershtatja per telefon */
 
     @media (max-width: 760px) {
@@ -275,65 +260,60 @@
   <main>
 
     <a class="back" href="destinations.html">
-      ← Të gjitha destinacionet
+      ← All destinations
     </a>
 
     <section class="hero" aria-labelledby="titulli">
 
       <img class="hero-photo"
            src="All%20Images/images%20Details/ksamil.jpg"
-           alt="Bregdeti i Ksamilit">
+           alt="The Ksamil coast">
 
       <div>
 
         <div class="tags">
-          <span>Det</span>
-          <span>Shqipëri</span>
+          <span>Coast</span>
+          <span>Albania</span>
         </div>
 
         <h1 id="titulli">Ksamil</h1>
 
         <p class="subtitle">
-          Arratisje drejt parajsës.
+          Escape to paradise.
         </p>
 
         <p class="description">
-          Shijo plazhet me ujë kristalor, ishujt e vegjël
-          dhe perëndimet e diellit në jug të Shqipërisë.
+          Enjoy clear waters, tiny islands and sunsets on the beaches of southern Albania.
         </p>
 
         <dl class="facts">
 
           <div>
-            <dt>Koha ideale</dt>
-            <dd>Maj – Shtator</dd>
+            <dt>Best time to visit</dt>
+            <dd>May – September</dd>
           </div>
 
           <div>
-            <dt>Qëndrimi</dt>
-            <dd>3 – 5 ditë</dd>
+            <dt>Length of stay</dt>
+            <dd>3 – 5 days</dd>
           </div>
 
           <div>
-            <dt>Vendndodhja</dt>
-            <dd>Sarandë, Shqipëri</dd>
+            <dt>Location</dt>
+            <dd>Sarandë, Albania</dd>
           </div>
 
         </dl>
 
         <div class="actions">
 
-          <button class="button primary"
-                  id="rezervo"
-                  type="button">
-            Rezervo udhëtimin →
-          </button>
+          <a class="button primary" href="#vendet">See places to visit ↓</a>
 
           <button class="button"
                   id="preferuar"
                   type="button"
                   aria-pressed="false">
-            ♡ Shto në të preferuara
+            ♡ Add to favorites
           </button>
 
         </div>
@@ -347,22 +327,22 @@
     <section class="places" aria-labelledby="vendet">
 
       <div class="places-heading">
-        <h2 id="vendet">Mos i humbisni këto vende</h2>
+        <h2 id="vendet">Places you shouldn’t miss</h2>
       </div>
 
       <div class="cards">
 
-        <!-- Ishujt e Ksamilit -->
+        <!-- Ksamil Islands -->
 
         <a class="place"
            href="https://www.google.com/maps/search/?api=1&query=Ksamil+Islands+Albania"
            target="_blank"
            rel="noopener noreferrer">
 
-          <img src="All%20Images/images%20Details/ksamil.jpg" alt="Ishujt e Ksamilit">
+          <img src="All%20Images/images%20Details/ksamil.jpg" alt="Ksamil Islands">
 
           <h3>
-            Ishujt e Ksamilit
+            Ksamil Islands
 
             <svg class="arrow"
                  viewBox="0 0 24 24"
@@ -378,13 +358,12 @@
           </h3>
 
           <p>
-            Ishuj të vegjël të rrethuar nga ujërat
-            e kristalta të detit Jon.
+            Small islands surrounded by the crystal-clear waters of the Ionian Sea.
           </p>
 
         </a>
 
-        <!-- Parku i Butrintit -->
+        <!-- Butrint National Park -->
 
         <a class="place"
            href="https://www.google.com/maps/search/?api=1&query=Butrint+National+Park+Albania"
@@ -392,10 +371,10 @@
            rel="noopener noreferrer">
 
           <img src="https://ambasadat.gov.al/belgium/wp-content/uploads/sites/5/2024/11/Butrint-National-Park.jpg"
-               alt="Parku i Butrintit">
+               alt="Butrint National Park">
 
           <h3>
-            Parku i Butrintit
+            Butrint National Park
 
             <svg class="arrow"
                  viewBox="0 0 24 24"
@@ -411,8 +390,7 @@
           </h3>
 
           <p>
-            Qytet antik me monumente historike
-            dhe natyrë të pasur.
+            An ancient city with historic monuments and abundant wildlife.
           </p>
 
         </a>
@@ -425,10 +403,10 @@
            rel="noopener noreferrer">
 
           <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0b/b4/7d/31/stupendo.jpg?w=900&h=-1&s=1"
-               alt="Plazhi i Pulëbardhës">
+               alt="Pulëbardha Beach">
 
           <h3>
-            Plazhi i Pulëbardhës
+            Pulëbardha Beach
 
             <svg class="arrow"
                  viewBox="0 0 24 24"
@@ -444,8 +422,7 @@
           </h3>
 
           <p>
-            Plazh me ujë të kaltër, i rrethuar
-            nga shkëmbinjtë dhe natyra.
+            A beach with clear blue water framed by rocks and greenery.
           </p>
 
         </a>
@@ -503,43 +480,17 @@
       </div>
   </footer>
 
-  <!-- Rezervimi -->
-
-  <dialog id="rezervimi"
-          aria-labelledby="titulli-rezervimit">
-
-    <h2 id="titulli-rezervimit">
-      Rezervo udhëtimin
-    </h2>
-
-    <p>
-      Rezervimet online për Ksamilin ende nuk janë të hapura.
-    </p>
-
-    <form method="dialog">
-      <button class="button" type="submit">
-        Mbylle
-      </button>
-    </form>
-
-  </dialog>
-
   <script>
 
-    const rezervimi = document.querySelector("#rezervimi");
     const preferuar = document.querySelector("#preferuar");
-
-    document.querySelector("#rezervo").addEventListener("click", () => {
-      rezervimi.showModal();
-    });
 
     function shfaqPreferencen(ruajtur) {
 
       preferuar.setAttribute("aria-pressed", String(ruajtur));
 
       preferuar.textContent = ruajtur
-        ? "♥ Hiqe nga të preferuarat"
-        : "♡ Shto në të preferuara";
+        ? "♥ Remove from favorites"
+        : "♡ Add to favorites";
 
     }
 
