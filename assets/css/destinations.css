@@ -156,6 +156,8 @@ main h1 em {
   background-color: #2D3748;
   color: white;
 }
+
+/*
 .site-footer {
   margin: 50px 0 0;
   padding: clamp(40px, 6vw, 80px) 24px;
@@ -227,3 +229,4 @@ main h1 em {
     align-items: flex-start;
   }
 }
+*/

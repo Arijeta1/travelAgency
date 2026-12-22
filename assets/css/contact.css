@@ -134,6 +134,8 @@ form button:disabled { cursor: default; }
     .btn-kerko-oferte { transition: none; }
 }
 
+
+/*
 .site-footer {
   margin: 50px 0 0;
   padding: clamp(40px, 6vw, 80px) 24px;
@@ -205,3 +207,4 @@ form button:disabled { cursor: default; }
     align-items: flex-start;
   }
 }
+*/

@@ -20,15 +20,18 @@
     box-shadow: none;
 }
 .intro-section {
+    position: relative;
+    isolation: isolate;
     min-height: 90vh;
 
     background: linear-gradient(
         rgba(0, 0, 0, 0.20),
         rgba(0, 0, 0, 0.55)
-    ), url("img/homeBackground.jpg");
+    ), var(--hero-image, url("img/homeBackground.jpg"));
 
     background-size: cover;
     background-position: center;
+    background-repeat: no-repeat;
 
     display: flex;
     align-items: center;
@@ -585,7 +588,7 @@
                 <a href="destinations.html" class="nav-link">Destinations</a>
             </li>
             <li class="nav-item">
-                <a href="#aboutUs" class="nav-link">About Us</a>
+                <a href="aboutus.html" class="nav-link">About Us</a>
             </li>
             <li class="nav-item">
                 <a href="contact.html" class="nav-link">Contact Us</a>
@@ -807,26 +810,13 @@
 <footer class="nextstop-footer">
     <div class="nextstop-footer__inner">
         <div class="nextstop-footer__grid">
-            <div class="nextstop-footer__brand">
-                <a class="nextstop-footer__logo" href="home.html">
-                    NextStop Travel
-                </a>
-                <p>
-                    Explore the Balkans with thoughtfully planned trips,
-                    from the Albanian Riviera to the mountains of Rugova.
+
+            <div class="nextstop-footer__inner">
+                <p class="site-footer-brand">TravelAgency</p>
+                <p class="site-footer-description">
+                    Zbulo bregdetin, malet dhe qytetet e trevave shqiptare.
                 </p>
             </div>
-
-            <nav class="nextstop-footer__group" aria-label="Footer destinations">
-                <h2>Destinations</h2>
-                <ul>
-                    <li><a href="ksamil.html">Ksamil</a></li>
-                    <li><a href="theth.html">Theth</a></li>
-                    <li><a href="rugove.html">Rugova</a></li>
-                    <li><a href="ulqin.html">Ulcinj</a></li>
-                    <li><a href="destinations.html">All Destinations</a></li>
-                </ul>
-            </nav>
 
             <div class="nextstop-footer__group">
                 <h2>Contact</h2>
@@ -854,7 +844,55 @@
     
 <!--Pjesa e javascript-->
 <script>
-   
+     const intro = document.querySelector(".intro-section");
+
+    const images = [
+        "img/homeBackground.jpg",
+        "img/background.avif",
+        "img/background2.jpg",
+        "img/background3.avif"
+    ];
+
+    const layer = document.createElement("div");
+    layer.className = "intro-next-photo";
+    layer.setAttribute("aria-hidden", "true");
+    intro.prepend(layer);
+
+    const gradient = "linear-gradient(rgba(0,0,0,0.20), rgba(0,0,0,0.55))";
+    let index = 0;
+
+    async function changeBackground() {
+        index = (index + 1) % images.length;
+
+        const photo = new Image();
+        photo.src = images[index];
+
+        try {
+            await photo.decode();
+
+            const url = `url("${images[index]}")`;
+            layer.style.backgroundImage = `${gradient}, ${url}`;
+
+            const duration = matchMedia("(prefers-reduced-motion: reduce)").matches
+                ? 0
+                : 2200;
+
+            const fade = layer.animate(
+                [{ opacity: 0 }, { opacity: 1 }],
+                { duration, easing: "ease-in-out", fill: "forwards" }
+            );
+
+            await fade.finished;
+            intro.style.setProperty("--hero-image", url);
+            fade.cancel();
+        } catch {
+            console.warn("Nuk u ngarkua fotoja:", images[index]);
+        }
+
+        setTimeout(changeBackground, 4000);
+    }
+
+    setTimeout(changeBackground, 4000);
 </script>
 </body>
 </html>
