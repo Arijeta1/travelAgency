@@ -17,3 +17,16 @@ buttons.forEach((button) => {
     });
   });
 });
+const destinationIds = ["ksamil", "theth", "prizren", "ulqin", "rugove", "tetove"];
+
+function updateFavoritesCount() {
+  const count = destinationIds.reduce((total, id) => {
+    const isFavorite = localStorage.getItem(`${id}-preferuar`) === "true";
+    return total + (isFavorite ? 1 : 0);
+  }, 0);
+
+  document.querySelector("#favorites-count").textContent =
+    `Saved destinations: ${count}`;
+}
+
+window.addEventListener("pageshow", updateFavoritesCount);
