@@ -8,6 +8,7 @@
 
   <style>
     :root {
+      --sfondi: #f8f2e6;
       --teksti: #103b3f;
       --gjelber: #006b60;
       --e-hapur: #dce9df;
@@ -19,6 +20,7 @@
 
     body {
       margin: 0;
+      background: var(--sfondi);
       color: var(--teksti);
       font: 1rem/1.6 system-ui, sans-serif;
     }
@@ -195,8 +197,6 @@
   background: #dce9df;
 }
   </style>
-    <link rel="stylesheet" href="assets/css/footer.css">
-    <link rel="stylesheet" href="assets/css/page-background.css">
 </head>
 <body>
   <main>
@@ -277,53 +277,6 @@
       </div>
     </section>
   </main>
-
-<footer lang="en" class="nextstop-footer">
-    <div class="nextstop-footer__inner">
-        <div class="nextstop-footer__grid">
-            <div class="nextstop-footer__brand">
-                <a class="nextstop-footer__logo" href="home.html">
-                    NextStop Travel
-                </a>
-                <p>
-                    Explore the Balkans with thoughtfully planned trips,
-                    from the Albanian Riviera to the mountains of Rugova.
-                </p>
-            </div>
-
-            <nav class="nextstop-footer__group" aria-label="Footer destinations">
-                <h2>Destinations</h2>
-                <ul>
-                    <li><a href="ksamil.html">Ksamil</a></li>
-                    <li><a href="theth.html">Theth</a></li>
-                    <li><a href="rugove.html">Rugova</a></li>
-                    <li><a href="ulqin.html">Ulcinj</a></li>
-                    <li><a href="destinations.html">All Destinations</a></li>
-                </ul>
-            </nav>
-
-            <div class="nextstop-footer__group">
-                <h2>Contact</h2>
-                <p>Have a question or want to plan a trip?</p>
-                <a class="nextstop-footer__contact" href="contact.html">
-                    Contact Us <span aria-hidden="true">→</span>
-                </a>
-            </div>
-        </div>
-
-        <div class="nextstop-footer__bottom">
-            <p>&copy; 2026 NextStop Travel. All rights reserved.</p>
-
-            <nav class="nextstop-footer__actions" aria-label="Footer shortcuts">
-                <a href="home.html">Home</a>
-                <a class="nextstop-footer__top" href="#">
-                    Back to Top <span aria-hidden="true">↑</span>
-                </a>
-            </nav>
-
-        </div>
-    </div>
-</footer>
   <script>
   document.querySelectorAll("[data-preferuar]").forEach((butoni) => {
     const celesi = `${butoni.dataset.preferuar}-preferuar`;

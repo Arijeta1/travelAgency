@@ -148,7 +148,7 @@
     --destination-ink: #2D3748;
     --destination-pink: #FBE4E5;
     padding: clamp(48px, 6vw, 88px) clamp(18px, 4vw, 64px);
-    background: var(--page-background);
+    background: #FFF6F5;
     color: var(--destination-ink);
     font-family: "Roboto", Arial, sans-serif;
 }
@@ -405,7 +405,7 @@
     --review-pink: #FBE4E5;
     --review-accent: #9B4663;
     padding: clamp(56px, 9vw, 120px) clamp(20px, 4vw, 56px);
-    background: var(--page-background);
+    background: #FFF6F5;
     color: var(--review-ink);
     font-family: "Roboto", Arial, sans-serif;
 }
@@ -509,7 +509,7 @@
 }
 
 .home-quote .home-quote-link:hover {
-    background: var(--page-background);
+    background: #FFF6F5;
 }
 
 .home-quote-link:focus-visible {
@@ -532,12 +532,38 @@
         transition: none;
     }
 }
+.nextstop-footer__bottom {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.nextstop-footer__actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 20px;
+}
+
+.nextstop-footer__actions .nextstop-footer__top {
+    display: inline-block;
+    padding: 8px 14px;
+    border: 1px solid #FBE4E5;
+    border-radius: 999px;
+    color: #FBE4E5;
+}
+
+.nextstop-footer__actions .nextstop-footer__top:hover {
+    background-color: #FBE4E5;
+    color: #2D3748;
+    text-decoration: none;
+}
 /* Fundi i style per section 4*/
 
 </style>
 
-    <link rel="stylesheet" href="assets/css/footer.css">
-    <link rel="stylesheet" href="assets/css/page-background.css">
 </head>
 
 <body>
@@ -778,7 +804,7 @@
 <!--Fundi i section 4-->
 
 <!--Footer-->
-<footer lang="en" class="nextstop-footer">
+<footer class="nextstop-footer">
     <div class="nextstop-footer__inner">
         <div class="nextstop-footer__grid">
             <div class="nextstop-footer__brand">
@@ -816,7 +842,7 @@
 
             <nav class="nextstop-footer__actions" aria-label="Footer shortcuts">
                 <a href="home.html">Home</a>
-                <a class="nextstop-footer__top" href="#">
+                <a class="nextstop-footer__top" href="#top">
                     Back to Top <span aria-hidden="true">↑</span>
                 </a>
             </nav>
