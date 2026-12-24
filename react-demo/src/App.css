@@ -1,0 +1,421 @@
+﻿
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #FFF6F5;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.header {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    background-color: #2D3748;
+    z-index: 1000;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    height: 80px;
+}
+
+.logo {
+    display: flex;
+    align-items: baseline;
+    text-decoration: none;
+    color: #FFF6F5;
+    font-size: 30px;
+    font-style: italic;
+    font-family: "Pacifico", cursive;
+    transition: 0.3s ease;
+}
+
+.logo:hover {
+    opacity: 0.8;
+}
+
+#logo {
+    color: #FBE4E5;
+    font-size: 17px;
+    margin-left: 10px;
+    font-family: "Montserrat", sans-serif;
+    font-style: normal;
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    list-style: none;
+    margin-top: 10px;
+    padding: 0;
+}
+
+.nav-link {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    font-weight: 500;
+    color: #F1E9EE;
+    font-family: "Poppins", sans-serif;
+    font-size: 17px;
+    font-style: normal;
+    transition: 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #FBE4E5;
+    transform: translateY(-2px);
+}
+
+.nav-link.active {
+    color: #FBE4E5;
+    border-bottom: 2px solid #9B4663;
+}
+
+.btn-kerko-oferte {
+    background-color: #FBE4E5;
+    color: #2D3748;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-family: "Roboto", sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.btn-kerko-oferte:hover {
+    background-color: #B76E79;
+    color: #FFFFFF;
+    transform: translateY(-2px);
+}
+/*Style per footer*/
+.nextstop-footer {
+    background-color: #2D3748;
+    color: #F1E9EE;
+    font-family: "Roboto", Arial, sans-serif;
+}
+
+.nextstop-footer__inner {
+    box-sizing: border-box;
+    max-width: 1400px;
+    margin-inline: auto;
+    padding: clamp(40px, 6vw, 80px) clamp(20px, 5vw, 64px) 0;
+}
+
+.nextstop-footer__grid {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) repeat(2, minmax(0, 1fr));
+    gap: clamp(28px, 5vw, 72px);
+}
+
+.nextstop-footer a {
+    color: inherit;
+    text-decoration: none;
+    text-underline-offset: 4px;
+}
+
+.nextstop-footer a:hover {
+    text-decoration: underline;
+}
+
+.nextstop-footer a:focus-visible {
+    outline: 2px solid #FBE4E5;
+    outline-offset: 4px;
+}
+
+.nextstop-footer .nextstop-footer__logo {
+    display: inline-block;
+    margin-bottom: 14px;
+    color: #FFF6F5;
+    font: italic 700 clamp(28px, 4vw, 38px)/1.2
+        "Playfair Display", Georgia, serif;
+}
+
+.nextstop-footer p {
+    margin: 0;
+    line-height: 1.65;
+}
+
+.nextstop-footer__brand p {
+    max-width: 40ch;
+}
+
+.nextstop-footer__group h2 {
+    margin: 0 0 16px;
+    color: #FBE4E5;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.nextstop-footer__group ul {
+    display: grid;
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.nextstop-footer .nextstop-footer__contact {
+    display: inline-block;
+    margin-top: 10px;
+    color: #FBE4E5;
+    font-weight: 700;
+}
+
+.nextstop-footer__bottom {
+    margin-top: clamp(32px, 5vw, 64px);
+    padding: 20px 0;
+    border-top: 1px solid rgb(251 228 229 / 25%);
+    color: #D9D1DC;
+    font-size: 14px;
+}
+
+@media (max-width: 700px) {
+    .nextstop-footer__grid {
+        grid-template-columns: 1fr;
+    }
+}
+/*fundi i style per footer*/
+.nextstop-footer__bottom {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.nextstop-footer__actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 20px;
+}
+
+.nextstop-footer__actions .nextstop-footer__top {
+    display: inline-block;
+    padding: 8px 14px;
+    border: 1px solid #FBE4E5;
+    border-radius: 999px;
+    color: #FBE4E5;
+}
+
+.nextstop-footer__actions .nextstop-footer__top:hover {
+    background-color: #FBE4E5;
+    color: #2D3748;
+    text-decoration: none;
+}
+
+.destination-page .btn-kerko-oferte {
+    text-decoration: none;
+}
+
+.destination-page .header a:focus-visible {
+    outline: 3px solid #FBE4E5;
+    outline-offset: 4px;
+}
+
+.destination-page dialog {
+    margin: auto;
+}
+
+.destination-page dialog p {
+    margin-block: 1em;
+}
+
+@media (max-width: 1000px) {
+    .destination-page .navbar {
+        height: auto;
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+        gap: 10px;
+        padding: 12px;
+    }
+
+    .destination-page .nav-menu {
+        order: 1;
+        flex: 1 0 100%;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px 16px;
+        margin: 0;
+    }
+
+    .destination-page .nav-link,
+    .destination-page .btn-kerko-oferte {
+        font-size: 0.875rem;
+    }
+
+    .destination-page .btn-kerko-oferte {
+        padding: 9px 12px;
+    }
+}
+body {
+    --paper: #FFF6F5;
+    --ink: #2D3748;
+    --accent: #9B4663;
+    --line: #E0CDD3;
+    background: var(--paper);
+    color: var(--ink);
+}
+
+main, main * { box-sizing: border-box; }
+main { font-family: Roboto, Arial, sans-serif; }
+main a { color: inherit; text-decoration: none; }
+main a:hover { text-decoration: underline; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+.navbar .btn-kerko-oferte { text-decoration: none; }
+
+@media (max-width: 60rem) {
+    .navbar {
+        height: auto;
+        padding: 10px 3%;
+        flex-wrap: wrap;
+        row-gap: 10px;
+    }
+
+    .nav-menu {
+        order: 1;
+        width: 100%;
+        justify-content: space-between;
+        gap: 4px;
+        margin: 0;
+    }
+
+    .nav-link { font-size: clamp(.72rem, 3vw, 1rem); }
+    .navbar .btn-kerko-oferte { font-size: .8rem; padding: 10px 12px; }
+    .logo { font-size: 1.5rem; }
+    #logo { font-size: .75rem; }
+}
+
+main {
+    width: min(94%, 1200px);
+    margin: auto;
+    line-height: 1.55;
+    display: grid;
+    gap: 2.5rem;
+    padding: clamp(2rem, 6vw, 5rem) 0;
+}
+
+.eyebrow {
+    font-size: .75rem;
+    letter-spacing: .2em;
+    text-transform: uppercase;
+    color: var(--accent);
+}
+
+h1 {
+    font: 400 clamp(3rem, 6vw, 5rem)/1.16 "Playfair Display", Georgia, serif;
+    letter-spacing: -.035em;
+    margin: 1rem 0 1.6rem;
+}
+
+.intro { color: #605461; max-width: 36ch; font-size: 1.1rem; }
+address { display: grid; gap: 1rem; margin-top: 2.25rem; font-style: normal; }
+address > * { display: flex; align-items: center; gap: 1rem; }
+svg {
+    width: 1em;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.7;
+    stroke-linejoin: round;
+    vertical-align: middle;
+}
+
+address svg {
+    color: var(--accent);
+    background: #FBE4E5;
+    width: 42px;
+    padding: 11px;
+    border-radius: 50%;
+}
+
+form {
+    scroll-margin-top: 8rem;
+    background: #FFFDFC;
+    border-radius: 2rem;
+    box-shadow: 0 26px 48px -20px #2D374833;
+    padding: clamp(1.3rem, 4vw, 3rem);
+    display: grid;
+    gap: 1.25rem;
+    min-width: 0;
+}
+
+form h2 { font: 400 2rem "Playfair Display", Georgia, serif; margin-bottom: .75rem; }
+form h2, .wide { grid-column: 1 / -1; }
+label { min-width: 0; font-size: .9rem; font-weight: 600; }
+input, select, textarea {
+    display: block;
+    margin-top: .25rem;
+    width: 100%;
+    min-width: 0;
+    padding: .8rem 1rem;
+    border: 1px solid var(--line);
+    border-radius: 1.15rem;
+    background: transparent;
+    color: inherit;
+    font: 400 1rem Roboto, Arial, sans-serif;
+    box-shadow: 0 2px 3px #39210010;
+    resize: vertical;
+}
+
+input:hover, select:hover, textarea:hover { border-color: #B76E79; }
+form button.btn-kerko-oferte { padding: 1rem; font-size: 1rem; }
+form button:disabled { cursor: default; }
+form button:enabled { cursor: pointer; }
+form.checked :invalid { border-color: #a12239; }
+.field-error { display: block; color: #a12239; margin-top: .25rem; }
+.field-error { display: none; } form.checked :invalid + .field-error { display: block; }
+#quote-status { font-size: .9rem; text-align: center; }
+#quote-status.success { color: #176443; font-weight: 600; }
+@media (min-width: 32rem) {
+    form { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (min-width: 48rem) {
+    main {
+        grid-template-columns: 41% 54%;
+        gap: 5%;
+        align-items: start;
+    }
+    input, select, textarea { font-size: .92rem; padding-inline: .75rem; }
+}
+
+@media (max-width: 22rem) {
+    .navbar .btn-kerko-oferte { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .btn-kerko-oferte { transition: none; }
+}
+
+form button.MuiButton-root {
+    text-transform: none;
+    line-height: 1.4;
+    gap: .4rem;
+    background: #fbe4e5;
+    color: var(--ink);
+    border-radius: 25px;
+}
+form button.MuiButton-root:hover { background: var(--accent); color: white; }
+form button.Mui-focusVisible { outline: 3px solid var(--accent); }
+form h2.MuiTypography-root { font: 400 2rem "Playfair Display", Georgia, serif; }
+

@@ -1,0 +1,207 @@
+body {
+    --paper: #FFF6F5;
+    --ink: #2D3748;
+    --accent: #9B4663;
+    --line: #E0CDD3;
+    background: var(--paper);
+    color: var(--ink);
+}
+
+main, main *, .site-footer, .site-footer * { box-sizing: border-box; }
+main, .site-footer { font-family: Roboto, Arial, sans-serif; }
+main a { color: inherit; text-decoration: none; }
+main a:hover { text-decoration: underline; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+.navbar .btn-kerko-oferte { text-decoration: none; }
+.nav-link.active { border-bottom: 2px solid #903D61; }
+
+@media (max-width: 60rem) {
+    .navbar {
+        height: auto;
+        padding: 10px 3%;
+        flex-wrap: wrap;
+        row-gap: 10px;
+    }
+
+    .nav-menu {
+        order: 1;
+        width: 100%;
+        justify-content: space-between;
+        gap: 4px;
+        margin: 0;
+    }
+
+    .nav-link { font-size: clamp(.72rem, 3vw, 1rem); }
+    .navbar .btn-kerko-oferte { font-size: .8rem; padding: 10px 12px; }
+    .logo { font-size: 1.5rem; }
+    #logo { font-size: .75rem; }
+}
+
+main {
+    width: min(94%, 1200px);
+    margin: auto;
+    line-height: 1.55;
+    display: grid;
+    gap: 2.5rem;
+    padding: clamp(2rem, 6vw, 5rem) 0;
+}
+
+.eyebrow {
+    font-size: .75rem;
+    letter-spacing: .2em;
+    text-transform: uppercase;
+    color: var(--accent);
+}
+
+h1 {
+    font: 400 clamp(3rem, 6vw, 5rem)/1.16 "Playfair Display", Georgia, serif;
+    letter-spacing: -.035em;
+    margin: 1rem 0 1.6rem;
+}
+
+.intro { color: #605461; max-width: 36ch; font-size: 1.1rem; }
+address { display: grid; gap: 1rem; margin-top: 2.25rem; font-style: normal; }
+address > * { display: flex; align-items: center; gap: 1rem; }
+svg {
+    width: 1em;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.7;
+    stroke-linejoin: round;
+    vertical-align: middle;
+}
+
+address svg {
+    color: var(--accent);
+    background: #FBE4E5;
+    width: 42px;
+    padding: 11px;
+    border-radius: 50%;
+}
+
+form {
+    scroll-margin-top: 8rem;
+    background: #FFFDFC;
+    border-radius: 2rem;
+    box-shadow: 0 26px 48px -20px #2D374833;
+    padding: clamp(1.3rem, 4vw, 3rem);
+    display: grid;
+    gap: 1.25rem;
+    min-width: 0;
+}
+
+form h2 { font: 400 2rem "Playfair Display", Georgia, serif; margin-bottom: .75rem; }
+form h2, .wide { grid-column: 1 / -1; }
+label { min-width: 0; font-size: .9rem; font-weight: 600; }
+input, select, textarea {
+    display: block;
+    margin-top: .25rem;
+    width: 100%;
+    min-width: 0;
+    padding: .8rem 1rem;
+    border: 1px solid var(--line);
+    border-radius: 1.15rem;
+    background: transparent;
+    color: inherit;
+    font: 400 1rem Roboto, Arial, sans-serif;
+    box-shadow: 0 2px 3px #39210010;
+    resize: vertical;
+}
+
+input:hover, select:hover, textarea:hover { border-color: #B76E79; }
+form button.btn-kerko-oferte { padding: 1rem; font-size: 1rem; }
+form button:disabled { cursor: default; }
+@media (min-width: 32rem) {
+    form { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (min-width: 48rem) {
+    main {
+        grid-template-columns: 41% 54%;
+        gap: 5%;
+        align-items: start;
+    }
+    input, select, textarea { font-size: .92rem; padding-inline: .75rem; }
+}
+
+@media (max-width: 22rem) {
+    .navbar .btn-kerko-oferte { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .btn-kerko-oferte { transition: none; }
+}
+
+.site-footer {
+  margin: 50px 0 0;
+  padding: clamp(40px, 6vw, 80px) 24px;
+  border-top: 1px solid #903D61;
+  background-color: #352039;
+  color: #FFF7E8;
+}
+
+.site-footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px 32px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.site-footer-brand {
+  margin: 0;
+  font-family: Georgia, serif;
+  font-size: clamp(1.75rem, 3vw, 2.5rem);
+}
+
+.site-footer-description {
+  max-width: 42ch;
+  margin: 10px 0 0;
+  color: #FFF7E8;
+  line-height: 1.6;
+}
+
+.site-footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 20px;
+}
+
+.site-footer-links a {
+  color: #FFF7E8;
+  font-size: 0.95rem;
+  text-underline-offset: 4px;
+}
+
+.site-footer-links a:hover {
+  color: #FFBF38;
+}
+
+.site-footer-links a[href="#"] {
+  padding: 10px 16px;
+  border: 1px solid #FFBF38;
+  border-radius: 999px;
+  text-decoration: none;
+}
+
+.site-footer-links a[href="#"]:hover {
+  background-color: #FFBF38;
+  color: #352039;
+}
+
+.site-footer-links a:focus-visible {
+  outline: 2px solid #FFF7E8;
+  outline-offset: 4px;
+}
+
+@media (max-width: 600px) {
+  .site-footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
