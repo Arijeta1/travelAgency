@@ -1,11 +1,123 @@
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #FFF6F5;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.header {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    background-color: #2D3748;
+    z-index: 1000;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    height: 80px;
+}
+
+.logo {
+    display: flex;
+    align-items: baseline;
+    text-decoration: none;
+    color: #FFF6F5;
+    font-size: 30px;
+    font-style: italic;
+    font-family: "Pacifico", cursive;
+    transition: 0.3s ease;
+}
+
+.logo:hover {
+    opacity: 0.8;
+}
+
+#logo {
+    color: #FBE4E5;
+    font-size: 17px;
+    margin-left: 10px;
+    font-family: "Montserrat", sans-serif;
+    font-style: normal;
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    list-style: none;
+    margin-top: 10px;
+    padding: 0;
+}
+
+.nav-link {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    font-weight: 500;
+    color: #F1E9EE;
+    font-family: "Poppins", sans-serif;
+    font-size: 17px;
+    font-style: normal;
+    transition: 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #FBE4E5;
+    transform: translateY(-2px);
+}
+
+.nav-link.active {
+    color: #FBE4E5;
+    border-bottom: 2px solid #9B4663;
+}
+
+.btn-kerko-oferte {
+    background-color: #FBE4E5;
+    color: #2D3748;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-family: "Roboto", sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.btn-kerko-oferte:hover {
+    background-color: #B76E79;
+    color: #FFFFFF;
+    transform: translateY(-2px);
+}
+/*
+
 *{
     margin: 0;
     padding: 0;
 }
 body{
+*/
     /*background-color:#FFE6E8;*/
+    /*
     background-color: #FFDFDD;
 }
+    */
+
+    /*
 html{
     scroll-behavior: smooth;
 }
@@ -85,4 +197,172 @@ html{
 .btn-kerko-oferte:hover {
     background-color: #B76E79;
     transform: translateY(-2px);
+}
+    */
+
+
+
+
+/*Style per footer*/
+.nextstop-footer {
+    background-color: #2D3748;
+    color: #F1E9EE;
+    font-family: "Roboto", Arial, sans-serif;
+}
+
+.nextstop-footer__inner {
+    box-sizing: border-box;
+    max-width: 1400px;
+    margin-inline: auto;
+    padding: clamp(40px, 6vw, 80px) clamp(20px, 5vw, 64px) 0;
+}
+
+.nextstop-footer__grid {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) repeat(2, minmax(0, 1fr));
+    gap: clamp(28px, 5vw, 72px);
+}
+
+.nextstop-footer a {
+    color: inherit;
+    text-decoration: none;
+    text-underline-offset: 4px;
+}
+
+.nextstop-footer a:hover {
+    text-decoration: underline;
+}
+
+.nextstop-footer a:focus-visible {
+    outline: 2px solid #FBE4E5;
+    outline-offset: 4px;
+}
+
+.nextstop-footer .nextstop-footer__logo {
+    display: inline-block;
+    margin-bottom: 14px;
+    color: #FFF6F5;
+    font: italic 700 clamp(28px, 4vw, 38px)/1.2
+        "Playfair Display", Georgia, serif;
+}
+
+.nextstop-footer p {
+    margin: 0;
+    line-height: 1.65;
+}
+
+.nextstop-footer__brand p {
+    max-width: 40ch;
+}
+
+.nextstop-footer__group h2 {
+    margin: 0 0 16px;
+    color: #FBE4E5;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.nextstop-footer__group ul {
+    display: grid;
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.nextstop-footer .nextstop-footer__contact {
+    display: inline-block;
+    margin-top: 10px;
+    color: #FBE4E5;
+    font-weight: 700;
+}
+
+.nextstop-footer__bottom {
+    margin-top: clamp(32px, 5vw, 64px);
+    padding: 20px 0;
+    border-top: 1px solid rgb(251 228 229 / 25%);
+    color: #D9D1DC;
+    font-size: 14px;
+}
+
+@media (max-width: 700px) {
+    .nextstop-footer__grid {
+        grid-template-columns: 1fr;
+    }
+}
+/*fundi i style per footer*/
+.nextstop-footer__bottom {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.nextstop-footer__actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 20px;
+}
+
+.nextstop-footer__actions .nextstop-footer__top {
+    display: inline-block;
+    padding: 8px 14px;
+    border: 1px solid #FBE4E5;
+    border-radius: 999px;
+    color: #FBE4E5;
+}
+
+.nextstop-footer__actions .nextstop-footer__top:hover {
+    background-color: #FBE4E5;
+    color: #2D3748;
+    text-decoration: none;
+}
+
+.destination-page .btn-kerko-oferte {
+    text-decoration: none;
+}
+
+.destination-page .header a:focus-visible {
+    outline: 3px solid #FBE4E5;
+    outline-offset: 4px;
+}
+
+.destination-page dialog {
+    margin: auto;
+}
+
+.destination-page dialog p {
+    margin-block: 1em;
+}
+
+@media (max-width: 1000px) {
+    .destination-page .navbar {
+        height: auto;
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+        gap: 10px;
+        padding: 12px;
+    }
+
+    .destination-page .nav-menu {
+        order: 1;
+        flex: 1 0 100%;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px 16px;
+        margin: 0;
+    }
+
+    .destination-page .nav-link,
+    .destination-page .btn-kerko-oferte {
+        font-size: 0.875rem;
+    }
+
+    .destination-page .btn-kerko-oferte {
+        padding: 9px 12px;
+    }
 }
