@@ -21,12 +21,14 @@
 }
 .intro-section {
     min-height: 90vh;
-
+    position: relative;
+    overflow: hidden;
+/*
     background: linear-gradient(
         rgba(0, 0, 0, 0.20),
         rgba(0, 0, 0, 0.55)
     ), url("All%20Images/homeBackground.jpg");
-
+*/
     background-size: cover;
     background-position: center;
 
@@ -35,6 +37,36 @@
 
     padding: 0 10%;
     color: white;
+}
+
+.bg-foto {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity 1.5s ease-in-out;
+}
+
+.bg-foto.active {
+    opacity: 1;
+}
+.intro-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        rgba(0, 0, 0, 0.20),
+        rgba(0, 0, 0, 0.55)
+    );
+    z-index: 1;
+}
+
+.intro-section-content {
+    position: relative;
+    z-index: 2;
 }
 
 .intro-section-content {
@@ -536,7 +568,7 @@
 
 </style>
 </head>
-
+<script src="js/home.js"></script>
 <body class="site-page">
     
 <!--Navbar-->
@@ -570,6 +602,9 @@
 
 
 <section class="intro-section" id="home">
+    <img class="bg-foto active" src="All Images/homeBackground.jpg" alt="">
+    <img class="bg-foto" src="All Images/background.avif" alt="">
+    <img class="bg-foto" src="All Images/background2.jpg" alt="">
 
     <div class="intro-section-content">
 
