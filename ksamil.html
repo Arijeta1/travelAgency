@@ -102,14 +102,15 @@
 
         <!-- Ksamil Islands -->
 
-        <a class="place"
+        <div class="place">
+          <button class="zoom" type="button" aria-label="Enlarge photo of Ksamil Islands">
+            <img src="All%20Images/images%20Details/ksamil.jpg" alt="Ksamil Islands">
+          </button>
+          <a
            href="https://www.google.com/maps/search/?api=1&query=Ksamil+Islands+Albania"
            target="_blank"
            rel="noopener noreferrer">
-
-          <img src="All%20Images/images%20Details/ksamil.jpg" alt="Ksamil Islands">
-
-          <h3>
+            <h3>
             Ksamil Islands
 
             <svg class="arrow"
@@ -128,20 +129,21 @@
           <p>
             Small islands surrounded by the crystal-clear waters of the Ionian Sea.
           </p>
-
-        </a>
+          </a>
+        </div>
 
         <!-- Butrint National Park -->
 
-        <a class="place"
+        <div class="place">
+          <button class="zoom" type="button" aria-label="Enlarge photo of Butrint National Park">
+            <img src="https://ambasadat.gov.al/belgium/wp-content/uploads/sites/5/2024/11/Butrint-National-Park.jpg"
+               alt="Butrint National Park">
+          </button>
+          <a
            href="https://www.google.com/maps/search/?api=1&query=Butrint+National+Park+Albania"
            target="_blank"
            rel="noopener noreferrer">
-
-          <img src="https://ambasadat.gov.al/belgium/wp-content/uploads/sites/5/2024/11/Butrint-National-Park.jpg"
-               alt="Butrint National Park">
-
-          <h3>
+            <h3>
             Butrint National Park
 
             <svg class="arrow"
@@ -160,20 +162,21 @@
           <p>
             An ancient city with historic monuments and abundant wildlife.
           </p>
-
-        </a>
+          </a>
+        </div>
 
         <!-- Plazhi i Pulebardhes -->
 
-        <a class="place"
+        <div class="place">
+          <button class="zoom" type="button" aria-label="Enlarge photo of Pulëbardha Beach">
+            <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0b/b4/7d/31/stupendo.jpg?w=900&h=-1&s=1"
+               alt="Pulëbardha Beach">
+          </button>
+          <a
            href="https://www.google.com/maps/search/?api=1&query=Pulebardha+Beach+Albania"
            target="_blank"
            rel="noopener noreferrer">
-
-          <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0b/b4/7d/31/stupendo.jpg?w=900&h=-1&s=1"
-               alt="Pulëbardha Beach">
-
-          <h3>
+            <h3>
             Pulëbardha Beach
 
             <svg class="arrow"
@@ -192,8 +195,8 @@
           <p>
             A beach with clear blue water framed by rocks and greenery.
           </p>
-
-        </a>
+          </a>
+        </div>
 
       </div>
 
@@ -248,46 +251,10 @@
       </div>
   </footer>
 
-  <script>
-
-    const preferuar = document.querySelector("#preferuar");
-
-    function shfaqPreferencen(ruajtur) {
-
-      preferuar.setAttribute("aria-pressed", String(ruajtur));
-
-      preferuar.textContent = ruajtur
-        ? "♥ Remove from favorites"
-        : "♡ Add to favorites";
-
-    }
-
-    try {
-      shfaqPreferencen(
-        localStorage.getItem("ksamil-preferuar") === "true"
-      );
-    } catch {
-      // Butoni funksionon edhe pa ruajtje lokale.
-    }
-
-    preferuar.addEventListener("click", () => {
-
-      const ruajtur =
-        preferuar.getAttribute("aria-pressed") === "false";
-
-      shfaqPreferencen(ruajtur);
-
-      try {
-        localStorage.setItem(
-          "ksamil-preferuar",
-          String(ruajtur)
-        );
-      } catch {
-      }
-
-    });
-
-  </script>
-
+  <dialog class="photo-view" aria-label="Enlarged photo">
+    <button type="button">Close &times;</button>
+    <img alt="">
+  </dialog>
+  <script src="assets/js/zoom.js"></script>
 </body>
 </html>

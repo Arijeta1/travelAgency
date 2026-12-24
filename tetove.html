@@ -66,26 +66,38 @@
       </div>
 
       <div class="cards">
-        <a class="place"
+        <div class="place">
+          <button class="zoom" type="button" aria-label="Enlarge photo of Painted Mosque">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/5/58/Painted_Mosque_Tetovo_Interior.JPG"
+               alt="Painted Mosque" loading="lazy">
+          </button>
+          <a
            href="https://www.google.com/maps/search/?api=1&amp;query=Painted+Mosque+Tetovo">
-          <img src="https://upload.wikimedia.org/wikipedia/commons/5/58/Painted_Mosque_Tetovo_Interior.JPG"
-               alt="" loading="lazy">
-          <span>Painted Mosque</span>
-        </a>
+            <span>Painted Mosque</span>
+          </a>
+        </div>
 
-        <a class="place"
+        <div class="place">
+          <button class="zoom" type="button" aria-label="Enlarge photo of Arabati Baba Tekke">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/e/ec/Arabati_Baba_Tekke%2C_svatyne_radu_Bektasi_na_okraji_Tetova.jpg"
+               alt="Arabati Baba Tekke" loading="lazy">
+          </button>
+          <a
            href="https://www.google.com/maps/search/?api=1&amp;query=Arabati+Baba+Tekke+Tetovo">
-          <img src="https://upload.wikimedia.org/wikipedia/commons/e/ec/Arabati_Baba_Tekke%2C_svatyne_radu_Bektasi_na_okraji_Tetova.jpg"
-               alt="" loading="lazy">
-          <span>Arabati Baba Tekke</span>
-        </a>
+            <span>Arabati Baba Tekke</span>
+          </a>
+        </div>
 
-        <a class="place"
+        <div class="place">
+          <button class="zoom" type="button" aria-label="Enlarge photo of Popova Shapka">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/8/85/Popova_Shapka_winter_snow_landscape_02.JPG"
+               alt="Popova Shapka" loading="lazy">
+          </button>
+          <a
            href="https://www.google.com/maps/search/?api=1&amp;query=Popova+Shapka">
-          <img src="https://upload.wikimedia.org/wikipedia/commons/8/85/Popova_Shapka_winter_snow_landscape_02.JPG"
-               alt="" loading="lazy">
-          <span>Popova Shapka</span>
-        </a>
+            <span>Popova Shapka</span>
+          </a>
+        </div>
       </div>
 
 
@@ -139,33 +151,10 @@
       </div>
   </footer>
 
-  <script>
-    const preferuar = document.getElementById("preferuar");
-    const celesi = "tetove-preferuar";
-
-    function shfaqPreferencen(ruajtur) {
-      preferuar.setAttribute("aria-pressed", String(ruajtur));
-      preferuar.textContent = ruajtur
-        ? "♥ Remove from favorites"
-        : "♡ Add to favorites";
-    }
-
-    try {
-      shfaqPreferencen(localStorage.getItem(celesi) === "true");
-    } catch {
-      shfaqPreferencen(false);
-    }
-
-    preferuar.addEventListener("click", () => {
-      const ruajtur = preferuar.getAttribute("aria-pressed") === "false";
-      shfaqPreferencen(ruajtur);
-
-      try {
-        localStorage.setItem(celesi, String(ruajtur));
-      } catch {
-        
-      }
-    });
-  </script>
+  <dialog class="photo-view" aria-label="Enlarged photo">
+    <button type="button">Close &times;</button>
+    <img alt="">
+  </dialog>
+  <script src="assets/js/zoom.js"></script>
 </body>
 </html>

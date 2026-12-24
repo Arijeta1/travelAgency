@@ -71,32 +71,44 @@
       <h2 id="vendet">Places you shouldn’t miss</h2>
 
       <div class="cards">
-        <a class="place"
+        <div class="place">
+          <button class="zoom" type="button" aria-label="Enlarge photo of Prizren Fortress">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/c/c5/Kalaja_e_Prizrenit_-_Kosov%C3%AB.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" alt="Prizren Fortress" loading="lazy">
+          </button>
+          <a
            href="https://www.google.com/maps/search/?api=1&amp;query=Kalaja+e+Prizrenit">
-          <img src="https://upload.wikimedia.org/wikipedia/commons/c/c5/Kalaja_e_Prizrenit_-_Kosov%C3%AB.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" alt="" loading="lazy">
-          <span class="place-text">
+            <span class="place-text">
             <strong>Prizren Fortress ↗</strong>
             Views over the old town and the surrounding mountains.
           </span>
-        </a>
+          </a>
+        </div>
 
-        <a class="place"
+        <div class="place">
+          <button class="zoom" type="button" aria-label="Enlarge photo of Stone Bridge">
+            <img src="All%20Images/images%20Details/prizren.jpg" alt="Stone Bridge" loading="lazy">
+          </button>
+          <a
            href="https://www.google.com/maps/search/?api=1&amp;query=Ura+e+Gurit+Prizren">
-          <img src="All%20Images/images%20Details/prizren.jpg" alt="" loading="lazy">
-          <span class="place-text">
+            <span class="place-text">
             <strong>Stone Bridge ↗</strong>
             A historic bridge over the Lumbardh River.
           </span>
-        </a>
+          </a>
+        </div>
 
-        <a class="place"
+        <div class="place">
+          <button class="zoom" type="button" aria-label="Enlarge photo of Sinan Pasha Mosque">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEr52NMlUrxLqCzyT3FblGglIkUxVBaTS_BjAJfVzHTA&s=10" alt="Sinan Pasha Mosque" loading="lazy">
+          </button>
+          <a
            href="https://www.google.com/maps/search/?api=1&amp;query=Xhamia+e+Sinan+Pashes+Prizren">
-          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEr52NMlUrxLqCzyT3FblGglIkUxVBaTS_BjAJfVzHTA&s=10" alt="" loading="lazy">
-          <span class="place-text">
+            <span class="place-text">
             <strong>Sinan Pasha Mosque ↗</strong>
             A historic mosque near Shatërvan Square.
           </span>
-        </a>
+          </a>
+        </div>
       </div>
     </section>
   </main>
@@ -147,34 +159,11 @@
           </div>
       </div>
   </footer>
-  <script>
-  document.querySelectorAll("[data-preferuar]").forEach((butoni) => {
-    const celesi = `${butoni.dataset.preferuar}-preferuar`;
 
-    function shfaqPreferencen(ruajtur) {
-      butoni.setAttribute("aria-pressed", String(ruajtur));
-      butoni.textContent = ruajtur
-        ? "♥ Remove from favorites"
-        : "♡ Add to favorites";
-    }
-
-    try {
-      shfaqPreferencen(localStorage.getItem(celesi) === "true");
-    } catch {
-      shfaqPreferencen(false);
-    }
-
-    butoni.addEventListener("click", () => {
-      const ruajtur = butoni.getAttribute("aria-pressed") === "false";
-      shfaqPreferencen(ruajtur);
-
-      try {
-        localStorage.setItem(celesi, String(ruajtur));
-      } catch {
-        // Butoni funksionon deri në rifreskim edhe pa ruajtje lokale.
-      }
-    });
-  });
-</script>
+  <dialog class="photo-view" aria-label="Enlarged photo">
+    <button type="button">Close &times;</button>
+    <img alt="">
+  </dialog>
+  <script src="assets/js/zoom.js"></script>
 </body>
 </html>

@@ -62,23 +62,35 @@
       </div>
 
       <div class="cards">
-        <a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=Rugova+Canyon+Kosovo">
-          <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/Rugova_canyon_%28WPWTR17%29.jpg"
-               alt="" loading="lazy">
-          <span>Rugova Canyon</span>
-        </a>
+        <div class="place">
+          <button class="zoom" type="button" aria-label="Enlarge photo of Rugova Canyon">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/Rugova_canyon_%28WPWTR17%29.jpg"
+               alt="Rugova Canyon" loading="lazy">
+          </button>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Rugova+Canyon+Kosovo">
+            <span>Rugova Canyon</span>
+          </a>
+        </div>
 
-        <a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=Boge+Rugove+Kosovo">
-          <img src="https://upload.wikimedia.org/wikipedia/commons/6/65/Boge%2C_Rugova%2C_Kosov%C3%AB.JPG"
-               alt="" loading="lazy">
-          <span>Boga</span>
-        </a>
+        <div class="place">
+          <button class="zoom" type="button" aria-label="Enlarge photo of Boga">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/6/65/Boge%2C_Rugova%2C_Kosov%C3%AB.JPG"
+               alt="Boga" loading="lazy">
+          </button>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Boge+Rugove+Kosovo">
+            <span>Boga</span>
+          </a>
+        </div>
 
-        <a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=Liqenat+Rugove+Kosovo">
-          <img src="https://upload.wikimedia.org/wikipedia/commons/d/d1/Liqenat_Rugov%C3%AB.jpg"
-               alt="" loading="lazy">
-          <span>Lake Liqenat</span>
-        </a>
+        <div class="place">
+          <button class="zoom" type="button" aria-label="Enlarge photo of Lake Liqenat">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/d/d1/Liqenat_Rugov%C3%AB.jpg"
+               alt="Lake Liqenat" loading="lazy">
+          </button>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Liqenat+Rugove+Kosovo">
+            <span>Lake Liqenat</span>
+          </a>
+        </div>
       </div>
 
     </section>
@@ -131,33 +143,10 @@
       </div>
   </footer>
 
-  <script>
-    const preferuar = document.getElementById("preferuar");
-    const celesi = "rugove-preferuar";
-
-    function shfaqPreferencen(ruajtur) {
-      preferuar.setAttribute("aria-pressed", String(ruajtur));
-      preferuar.textContent = ruajtur
-        ? "♥ Remove from favorites"
-        : "♡ Add to favorites";
-    }
-
-    try {
-      shfaqPreferencen(localStorage.getItem(celesi) === "true");
-    } catch {
-      shfaqPreferencen(false);
-    }
-
-    preferuar.addEventListener("click", () => {
-      const ruajtur = preferuar.getAttribute("aria-pressed") === "false";
-      shfaqPreferencen(ruajtur);
-
-      try {
-        localStorage.setItem(celesi, String(ruajtur));
-      } catch {
-        // Zgjedhja mbetet aktive deri në rifreskim.
-      }
-    });
-  </script>
+  <dialog class="photo-view" aria-label="Enlarged photo">
+    <button type="button">Close &times;</button>
+    <img alt="">
+  </dialog>
+  <script src="assets/js/zoom.js"></script>
 </body>
 </html>

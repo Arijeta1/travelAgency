@@ -69,32 +69,44 @@
       <h2 id="vendet">Places you shouldn’t miss</h2>
 
       <div class="cards">
-        <a class="place"
+        <div class="place">
+          <button class="zoom" type="button" aria-label="Enlarge photo of Ulcinj Fortress">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/d/da/Panorama_of_Ulcinj_in_Montenegro_%282%29.jpg?utm_source=sq.wikipedia.org&utm_campaign=index&utm_content=original" alt="Ulcinj Fortress" loading="lazy">
+          </button>
+          <a
            href="https://www.google.com/maps/search/?api=1&amp;query=Ulcinj+Old+Town">
-          <img src="https://upload.wikimedia.org/wikipedia/commons/d/da/Panorama_of_Ulcinj_in_Montenegro_%282%29.jpg?utm_source=sq.wikipedia.org&utm_campaign=index&utm_content=original" alt="" loading="lazy">
-          <span class="place-text">
+            <span class="place-text">
             <strong>Ulcinj Fortress ↗</strong>
             Stone lanes and sea views in the old town.
           </span>
-        </a>
+          </a>
+        </div>
 
-        <a class="place"
+        <div class="place">
+          <button class="zoom" type="button" aria-label="Enlarge photo of Long Beach">
+            <img src="https://gdb.rferl.org/4c658318-5553-46c8-a5f2-08dd4a814ce6_w408_r1.jpg" alt="Long Beach" loading="lazy">
+          </button>
+          <a
            href="https://www.google.com/maps/search/?api=1&amp;query=Velika+Plaza+Ulcinj">
-          <img src="https://gdb.rferl.org/4c658318-5553-46c8-a5f2-08dd4a814ce6_w408_r1.jpg" alt="" loading="lazy">
-          <span class="place-text">
+            <span class="place-text">
             <strong>Long Beach ↗</strong>
             A long stretch of sand south of town.
           </span>
-        </a>
+          </a>
+        </div>
 
-        <a class="place"
+        <div class="place">
+          <button class="zoom" type="button" aria-label="Enlarge photo of Ada Bojana">
+            <img src="https://cdn.sanity.io/images/ojhw1baz/production/745e4b7edf8b68cc8142f8c0b6b8e3c336593a68-1200x800.jpg" alt="Ada Bojana" loading="lazy">
+          </button>
+          <a
            href="https://www.google.com/maps/search/?api=1&amp;query=Ada+Bojana+Ulcinj">
-          <img src="https://cdn.sanity.io/images/ojhw1baz/production/745e4b7edf8b68cc8142f8c0b6b8e3c336593a68-1200x800.jpg" alt="" loading="lazy">
-          <span class="place-text">
+            <span class="place-text">
             <strong>Ada Bojana ↗</strong>
             An island where the Bojana River flows into the Adriatic.
           </span>
-        </a>
+          </a>
+        </div>
       </div>
     </section>
   </main>
@@ -145,34 +157,11 @@
           </div>
       </div>
   </footer>
-  <script>
-  document.querySelectorAll("[data-preferuar]").forEach((butoni) => {
-    const celesi = `${butoni.dataset.preferuar}-preferuar`;
 
-    function shfaqPreferencen(ruajtur) {
-      butoni.setAttribute("aria-pressed", String(ruajtur));
-      butoni.textContent = ruajtur
-        ? "♥ Remove from favorites"
-        : "♡ Add to favorites";
-    }
-
-    try {
-      shfaqPreferencen(localStorage.getItem(celesi) === "true");
-    } catch {
-      shfaqPreferencen(false);
-    }
-
-    butoni.addEventListener("click", () => {
-      const ruajtur = butoni.getAttribute("aria-pressed") === "false";
-      shfaqPreferencen(ruajtur);
-
-      try {
-        localStorage.setItem(celesi, String(ruajtur));
-      } catch {
-        // Butoni funksionon deri në rifreskim edhe pa ruajtje lokale.
-      }
-    });
-  });
-</script>
+  <dialog class="photo-view" aria-label="Enlarged photo">
+    <button type="button">Close &times;</button>
+    <img alt="">
+  </dialog>
+  <script src="assets/js/zoom.js"></script>
 </body>
 </html>

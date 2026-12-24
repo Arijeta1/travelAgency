@@ -70,29 +70,41 @@
       <h2 id="vendet">Places you shouldn’t miss</h2>
 
       <div class="cards">
-  <a class="place"
-     href="https://www.google.com/maps/search/?api=1&amp;query=Theth+Church">
-    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6EX3plstBd3ls4AXcWi6zaNtmUetB8kF-oUs_IpnbOg&s=10"
+  <div class="place">
+    <button class="zoom" type="button" aria-label="Enlarge photo of Theth Church">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6EX3plstBd3ls4AXcWi6zaNtmUetB8kF-oUs_IpnbOg&s=10"
          alt="Theth Church" loading="lazy">
-    <strong>Theth Church ↗</strong>
+    </button>
+    <a
+     href="https://www.google.com/maps/search/?api=1&amp;query=Theth+Church">
+      <strong>Theth Church ↗</strong>
     A stone church in the heart of the village.
-  </a>
+    </a>
+  </div>
 
-  <a class="place"
-     href="https://www.google.com/maps/search/?api=1&amp;query=Grunas+Waterfall+Theth">
-    <img src="https://www.shutterstock.com/editorial/image-editorial/M7T9A4wfOeTekdx2NTUyMTI=/waterfall-grunas-ujevara-e-grunasit-near-theth-550nw-10022432a.jpg"
+  <div class="place">
+    <button class="zoom" type="button" aria-label="Enlarge photo of Grunas Waterfall">
+      <img src="https://www.shutterstock.com/editorial/image-editorial/M7T9A4wfOeTekdx2NTUyMTI=/waterfall-grunas-ujevara-e-grunasit-near-theth-550nw-10022432a.jpg"
          alt="Grunas Waterfall" loading="lazy">
-    <strong>Grunas Waterfall ↗</strong>
+    </button>
+    <a
+     href="https://www.google.com/maps/search/?api=1&amp;query=Grunas+Waterfall+Theth">
+      <strong>Grunas Waterfall ↗</strong>
     A trail leads from the village to the waterfall.
-  </a>
+    </a>
+  </div>
 
-  <a class="place"
-     href="https://www.google.com/maps/search/?api=1&amp;query=Blue+Eye+Theth+Nderlysaj">
-    <img src="https://ak-d.tripcdn.com/images/1mi16424x9a9b5rwg1BE3.jpg?proc=source/trip"
+  <div class="place">
+    <button class="zoom" type="button" aria-label="Enlarge photo of Blue Eye of Theth">
+      <img src="https://ak-d.tripcdn.com/images/1mi16424x9a9b5rwg1BE3.jpg?proc=source/trip"
          alt="Blue Eye of Theth" loading="lazy">
-    <strong>Blue Eye of Theth ↗</strong>
+    </button>
+    <a
+     href="https://www.google.com/maps/search/?api=1&amp;query=Blue+Eye+Theth+Nderlysaj">
+      <strong>Blue Eye of Theth ↗</strong>
     A natural pool of clear blue water near Ndërlysaj.
-  </a>
+    </a>
+  </div>
 </div>
 
 
@@ -145,34 +157,11 @@
           </div>
       </div>
   </footer>
-  <script>
-  document.querySelectorAll("[data-preferuar]").forEach((butoni) => {
-    const celesi = `${butoni.dataset.preferuar}-preferuar`;
 
-    function shfaqPreferencen(ruajtur) {
-      butoni.setAttribute("aria-pressed", String(ruajtur));
-      butoni.textContent = ruajtur
-        ? "♥ Remove from favorites"
-        : "♡ Add to favorites";
-    }
-
-    try {
-      shfaqPreferencen(localStorage.getItem(celesi) === "true");
-    } catch {
-      shfaqPreferencen(false);
-    }
-
-    butoni.addEventListener("click", () => {
-      const ruajtur = butoni.getAttribute("aria-pressed") === "false";
-      shfaqPreferencen(ruajtur);
-
-      try {
-        localStorage.setItem(celesi, String(ruajtur));
-      } catch {
-        // Butoni funksionon deri në rifreskim edhe pa ruajtje lokale.
-      }
-    });
-  });
-</script>
+  <dialog class="photo-view" aria-label="Enlarged photo">
+    <button type="button">Close &times;</button>
+    <img alt="">
+  </dialog>
+  <script src="assets/js/zoom.js"></script>
 </body>
 </html>
