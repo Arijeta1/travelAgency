@@ -82,6 +82,7 @@ html {
 
 .nav-link.active {
     color: #FBE4E5;
+    border-bottom: 2px solid #9B4663;
 }
 
 .btn-kerko-oferte {
@@ -292,3 +293,76 @@ html{
     }
 }
 /*fundi i style per footer*/
+.nextstop-footer__bottom {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.nextstop-footer__actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 20px;
+}
+
+.nextstop-footer__actions .nextstop-footer__top {
+    display: inline-block;
+    padding: 8px 14px;
+    border: 1px solid #FBE4E5;
+    border-radius: 999px;
+    color: #FBE4E5;
+}
+
+.nextstop-footer__actions .nextstop-footer__top:hover {
+    background-color: #FBE4E5;
+    color: #2D3748;
+    text-decoration: none;
+}
+
+.destination-page .btn-kerko-oferte {
+    text-decoration: none;
+}
+
+.destination-page .header a:focus-visible {
+    outline: 3px solid #FBE4E5;
+    outline-offset: 4px;
+}
+
+.destination-page dialog {
+    margin: auto;
+}
+
+.destination-page dialog p {
+    margin-block: 1em;
+}
+
+@media (max-width: 1000px) {
+    .destination-page .navbar {
+        height: auto;
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+        gap: 10px;
+        padding: 12px;
+    }
+
+    .destination-page .nav-menu {
+        order: 1;
+        flex: 1 0 100%;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px 16px;
+        margin: 0;
+    }
+
+    .destination-page .nav-link,
+    .destination-page .btn-kerko-oferte {
+        font-size: 0.875rem;
+    }
+
+    .destination-page .btn-kerko-oferte {
+        padding: 9px 12px;
+    }
+}

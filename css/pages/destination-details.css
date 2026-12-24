@@ -1,0 +1,280 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  --slate: #2D3748;
+  --rose: #914e5a;
+  --blush: #FBE4E5;
+  color: var(--slate);
+  font: 1rem/1.5 "Segoe UI", Arial, sans-serif;
+}
+
+main {
+  width: min(1150px, calc(100% - 40px));
+  margin: 20px auto 36px;
+}
+
+main a {
+  color: inherit;
+}
+
+.back, .more {
+  display: inline-block;
+  margin: 0 0 18px 12px;
+  color: var(--slate);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 36px;
+  align-items: center;
+}
+
+.hero-photo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 28px;
+}
+
+.tags, .actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.tags span {
+  border-radius: 999px;
+  background: var(--blush);
+  padding: 4px 14px;
+  font-weight: 650;
+}
+
+h1, main h2, .subtitle {
+  font-family: Georgia, serif;
+}
+
+h1 {
+  margin: 8px 0 0;
+  font-size: clamp(3.5rem, 7vw, 5rem);
+  line-height: 1;
+}
+
+.subtitle {
+  margin: 8px 0 16px;
+  color: var(--rose);
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-style: italic;
+}
+
+.subtitle::after {
+  content: "";
+  display: block;
+  width: 110px;
+  height: 2px;
+  margin-top: 3px;
+  background: var(--rose);
+}
+
+.description {
+  margin: 0;
+  max-width: 58ch;
+  font-size: 1.15rem;
+}
+
+.facts {
+  display: grid;
+  grid-template-columns: 1fr;
+  margin: 24px 0 30px;
+}
+
+.facts div {
+  padding: 8px 0;
+}
+
+.facts div + div {
+  border-top: 1px solid #e5cdd1;
+}
+
+.facts dt {
+  font-size: 0.9rem;
+}
+
+.facts dd {
+  margin: 2px 0 0;
+  font-weight: 750;
+}
+
+.button {
+  display: inline-block;
+  padding: 11px 20px;
+  border: 1px solid var(--slate);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--slate);
+  font: inherit;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+a.button {
+  background: var(--slate);
+  color: white;
+  box-shadow: 0 6px 12px #2d374826;
+}
+
+.button[aria-pressed="true"] {
+  background: var(--blush);
+}
+
+/* Seksioni i vendeve */
+
+.places {
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 1px solid #e5cdd1;
+}
+
+.places-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+main h2 {
+  margin: 0 0 20px;
+  font-size: clamp(1.75rem, 4vw, 2.25rem);
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+}
+
+.place {
+  display: block;
+  padding: 20px;
+  border-radius: 20px;
+  background: white;
+  box-shadow: 0 4px 18px #2d374810;
+  text-decoration: none;
+  color: var(--slate);
+  transition: transform 0.25s ease,
+              box-shadow 0.25s ease;
+}
+
+.place img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.6 / 1;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.place strong, .place > span:not(.place-text), .place h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 15px 0 8px;
+  color: var(--slate);
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.place p {
+  margin: 0;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+/* Shigjeta e lokacionit */
+
+.arrow {
+  display: inline-block;
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
+  transition: transform 0.2s ease;
+}
+
+.place:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px #2d37481a;
+}
+
+.place:hover .arrow {
+  transform: translate(3px, -3px);
+}
+
+#vendet {
+  scroll-margin-top: 160px;
+}
+
+.facts dt, .description, .place p {
+  color: #536b7d;
+}
+
+main :focus-visible {
+  outline: 3px solid var(--rose);
+  outline-offset: 4px;
+}
+
+.back:hover, .more:hover, .place:hover strong {
+  color: var(--rose);
+  text-decoration: underline;
+}
+
+.button:hover, .button[aria-pressed="true"]:hover {
+  background: var(--rose);
+  border-color: var(--rose);
+  color: white;
+}
+
+.hero .button {
+  margin-top: 6px;
+}
+
+@media (min-width: 560px) {
+  .facts, .cards {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .facts div + div {
+    padding-left: 14px;
+    border-top: 0;
+    border-left: 1px solid #e5cdd1;
+  }
+
+  .place {
+    overflow-wrap: anywhere;
+  }
+}
+
+@media (min-width: 850px) {
+  .hero {
+    grid-template-columns: 40% minmax(0, 1fr);
+  }
+
+  .hero-photo {
+    aspect-ratio: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .place, .arrow {
+    transition: none;
+  }
+
+  .place:hover, .place:hover .arrow {
+    transform: none;
+  }
+}

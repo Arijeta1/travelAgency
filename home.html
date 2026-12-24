@@ -1,14 +1,14 @@
 <!DOCTYPE html>
-<html lang="en">
+<html id="top" lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Home Page</title>
-    <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200">
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;1,500&display=swap"
       rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
     <style>
 .header {
     position: absolute;
@@ -25,7 +25,7 @@
     background: linear-gradient(
         rgba(0, 0, 0, 0.20),
         rgba(0, 0, 0, 0.55)
-    ), url("img/homeBackground.jpg");
+    ), url("All%20Images/homeBackground.jpg");
 
     background-size: cover;
     background-position: center;
@@ -532,45 +532,16 @@
         transition: none;
     }
 }
-.nextstop-footer__bottom {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: space-between;
-    gap: 16px;
-}
-
-.nextstop-footer__actions {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 20px;
-}
-
-.nextstop-footer__actions .nextstop-footer__top {
-    display: inline-block;
-    padding: 8px 14px;
-    border: 1px solid #FBE4E5;
-    border-radius: 999px;
-    color: #FBE4E5;
-}
-
-.nextstop-footer__actions .nextstop-footer__top:hover {
-    background-color: #FBE4E5;
-    color: #2D3748;
-    text-decoration: none;
-}
 /* Fundi i style per section 4*/
 
 </style>
-
 </head>
 
-<body>
+<body class="site-page">
     
 <!--Navbar-->
 <header class="header">
-    <nav id="top" class="navbar">
+    <nav class="navbar">
         <!--Logo-->
         <a href="#" class="logo">
             <i class="fa-solid fa-cube"></i> NextStop<span id="logo">TRAVEL</span>
@@ -585,7 +556,7 @@
                 <a href="destinations.html" class="nav-link">Destinations</a>
             </li>
             <li class="nav-item">
-                <a href="#aboutUs" class="nav-link">About Us</a>
+                <a href="aboutus.html" class="nav-link">About Us</a>
             </li>
             <li class="nav-item">
                 <a href="contact.html" class="nav-link">Contact Us</a>
@@ -666,7 +637,7 @@
 
         <div class="home-destinations-grid">
             <a class="home-destination home-destination-featured" href="ksamil.html">
-                <img src="img/ksamil2.jpg" alt="" decoding="async">
+                <img src="All%20Images/ksamil2.jpg" alt="" decoding="async">
                 <span class="home-destination-country">Albania</span>
                 <span class="home-destination-arrow" aria-hidden="true">↗</span>
                 <div class="home-destination-info">
@@ -675,7 +646,7 @@
                 </div>
             </a>
             <a class="home-destination" href="theth.html">
-                <img src="img/Theth.jpg" alt="" decoding="async">
+                <img src="All%20Images/Theth.jpg" alt="" decoding="async">
                 <span class="home-destination-country">Albania</span>
                 <span class="home-destination-arrow" aria-hidden="true">↗</span>
                 <div class="home-destination-info">
@@ -684,7 +655,7 @@
                 </div>
             </a>
             <a class="home-destination" href="rugove.html">
-                <img src="img/rugove.webp" alt="" decoding="async">
+                <img src="All%20Images/rugove.webp" alt="" decoding="async">
                 <span class="home-destination-country">Kosovë</span>
                 <span class="home-destination-arrow" aria-hidden="true">↗</span>
                 <div class="home-destination-info">
@@ -693,7 +664,7 @@
                 </div>
             </a>
             <a class="home-destination" href="ulqin.html">
-                <img src="img/ulqin.webp" alt="" decoding="async">
+                <img src="All%20Images/ulqin.webp" alt="" decoding="async">
                 <span class="home-destination-country">Montenegro</span>
                 <span class="home-destination-arrow" aria-hidden="true">↗</span>
                 <div class="home-destination-info">
@@ -702,7 +673,7 @@
                 </div>
             </a>
             <a class="home-destination" href="tetove.html">
-                <img src="img/TETOVA.webp" alt="" decoding="async">
+                <img src="All%20Images/TETOVA.webp" alt="" decoding="async">
                 <span class="home-destination-country">North Macedonia</span>
                 <span class="home-destination-arrow" aria-hidden="true">↗</span>
                 <div class="home-destination-info">
@@ -711,7 +682,7 @@
                 </div>
             </a>
             <a class="home-destination" href="prizren.html">
-                <img src="img/prizren.jpg" alt="" decoding="async">
+                <img src="All%20Images/prizren.jpg" alt="" decoding="async">
                 <span class="home-destination-country">Kosovo</span>
                 <span class="home-destination-arrow" aria-hidden="true">↗</span>
                 <div class="home-destination-info">
@@ -804,7 +775,7 @@
 <!--Fundi i section 4-->
 
 <!--Footer-->
-<footer class="nextstop-footer">
+<footer lang="en" class="nextstop-footer">
     <div class="nextstop-footer__inner">
         <div class="nextstop-footer__grid">
             <div class="nextstop-footer__brand">
