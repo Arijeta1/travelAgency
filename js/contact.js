@@ -7,7 +7,8 @@ function updateDepartureLimit() {
     const now = new Date();
     const month = String(now.getMonth() + 1).padStart(2, "0");
     const day = String(now.getDate()).padStart(2, "0");
-    form.elements.departure.min = `${now.getFullYear()}-${month}-${day}`;
+    form.elements.departure.min =
+    now.getFullYear() + "-" + month + "-" + day;
 }
 
 function validationError(field) {
@@ -18,10 +19,17 @@ function validationError(field) {
         case "email":
             return field.validity.valid ? "" : "Enter a valid email address.";
         case "phone":
-            if (!value) return "";
-            const digits = value.replace(/\D/g, "");
-            return /^\+?[\d ().-]+$/.test(value) && digits.length >= 7 && digits.length <= 15
-                ? "" : "Enter a phone number with 7 to 15 digits.";
+            if (value === "") {
+            return "";
+            }
+            if (isNaN(value)) {
+            return "Please enter only numbers.";
+           }
+            if (value.length < 7 || value.length > 15) {
+            return "Enter a phone number with 7 to 15 digits.";
+            }
+
+    return "";
         case "destination":
             return value ? "" : "Choose a destination.";
         case "departure":
@@ -48,16 +56,31 @@ for (const field of fields) {
     });
 }
 
-form.addEventListener("input", () => {
+let successTimer;
+
+function restoreNotice() {
     statusMessage.classList.remove("success");
     statusMessage.textContent = demoNotice;
+}
+
+form.addEventListener("input", () => {
+    clearTimeout(successTimer);
+    restoreNotice();
 });
 
 form.addEventListener("submit", (event) => {
     event.preventDefault();
+    clearTimeout(successTimer);
     updateDepartureLimit();
     fields.forEach(showError);
-    const firstError = form.querySelector('[aria-invalid="true"]');
+    let firstError = null;
+
+for (let i = 0; i < fields.length; i++) {
+    if (validationError(fields[i]) !== "") {
+        firstError = fields[i];
+        break;
+    }
+}
     statusMessage.classList.toggle("success", !firstError);
     if (firstError) {
         statusMessage.textContent = "Please correct the highlighted fields.";
@@ -67,6 +90,7 @@ form.addEventListener("submit", (event) => {
     form.reset();
     fields.forEach(field => field.removeAttribute("aria-invalid"));
     statusMessage.textContent = "✅ Your form has been completed successfully!";
+    successTimer = setTimeout(restoreNotice, 5000);
 });
 
 updateDepartureLimit();
