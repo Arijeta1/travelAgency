@@ -18,6 +18,6 @@ Visitors can browse destinations, open a destination page, or select **Request a
 
 ## Quote requests
 
-The form asks for a name, email address, destination, departure date, and number of travelers. Visitors can also add a phone number and a message. The current prototype has a disabled **Send request** button and does not deliver requests.
+The form asks for a name, email address, destination, departure date, and number of travelers. Visitors can also add a phone number and a message. **Check request** validates the details locally. Invalid entries stay available for correction. On success, the form resets and shows a confirmation. The demo does not send requests.
 
-The main site runs in the browser with static files and client-side data. Accounts, bookings, and live weather are outside the first version. Contact Us is a candidate for the separate React exercise.
+The main site runs in the browser with static files and client-side data. Accounts, bookings, and live weather are outside the first version. Contact Us is the selected page for the separate React exercise.

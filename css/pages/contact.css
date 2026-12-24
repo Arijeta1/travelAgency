@@ -111,6 +111,12 @@ input, select, textarea {
 input:hover, select:hover, textarea:hover { border-color: #B76E79; }
 form button.btn-kerko-oferte { padding: 1rem; font-size: 1rem; }
 form button:disabled { cursor: default; }
+form button:enabled { cursor: pointer; }
+form [aria-invalid="true"] { border-color: #a12239; }
+.field-error { display: block; color: #a12239; margin-top: .25rem; }
+.field-error:empty { display: none; }
+#quote-status { font-size: .9rem; text-align: center; }
+#quote-status.success { color: #176443; font-weight: 600; }
 @media (min-width: 32rem) {
     form { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
