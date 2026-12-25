@@ -441,6 +441,33 @@
     color: var(--review-ink);
     font-family: "Roboto", Arial, sans-serif;
 }
+#showReviews {
+    display: block;
+    margin: 35px auto;
+    padding: 14px 30px;
+
+    background-color: #f8dce2;
+    color: #2d3748;
+
+    border: none;
+    border-radius: 30px;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#showReviews:hover {
+    background-color: #f3bfc9;
+    transform: translateY(-3px);
+}
+
+#showReviews:focus-visible {
+    outline: 3px solid #2d3748;
+    outline-offset: 4px;
+}
 
 .home-reviews-inner {
     max-width: 1280px;
@@ -568,7 +595,7 @@
 
 </style>
 </head>
-<script src="js/home.js"></script>
+<script src="js/home.js" defer></script>
 <body class="site-page">
     
 <!--Navbar-->
@@ -772,31 +799,15 @@
         <p class="home-reviews-label">Our travelers</p>
         <h2 id="home-reviews-title">What our travelers say</h2>
 
-        <div class="home-reviews-grid">
-            <figure class="home-review">
-                <p class="home-review-stars">
-                    <span role="img" aria-label="5 out of 5 stars">★★★★★</span>
-                </p>
-                <blockquote>“We would never have found those coves on our own. Every detail was just right.”</blockquote>
-                <figcaption><strong>Elira M.</strong> · Albanian Riviera</figcaption>
-            </figure>
+       <div class="home-reviews-grid" id="reviewsContainer">
 
-            <figure class="home-review">
-                <p class="home-review-stars">
-                    <span role="img" aria-label="5 out of 5 stars">★★★★★</span>
-                </p>
-                <blockquote>“The guesthouse, the food, the guide. Everything felt authentic. We’ll definitely be back.”</blockquote>
-                <figcaption><strong>Arben &amp; Teuta</strong> · Albanian Alps &amp; Theth</figcaption>
-            </figure>
+        <!--Ne kete pjese do ti vendosim kartelat permes javascript-->
 
-            <figure class="home-review">
-                <p class="home-review-stars">
-                    <span role="img" aria-label="5 out of 5 stars">★★★★★</span>
-                </p>
-                <blockquote>“The trip was well organized, and the team answered every question right away.”</blockquote>
-                <figcaption><strong>Marco R.</strong> · Kotor &amp; Budva</figcaption>
-            </figure>
-        </div>
+       </div>
+
+       <button type="button" id="showReviews" aria-expanded="false" aria-controls="reviewsContainer">
+            Show More Reviews
+       </button>
 
         <section class="home-quote" aria-labelledby="home-quote-title">
             <h2 id="home-quote-title">Ready for <em>your next trip?</em></h2>
