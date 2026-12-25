@@ -129,3 +129,32 @@ showReviews.addEventListener("click", function() {
     shfaqReviews();
 
 });
+
+/*pjesa e jquery */
+
+// FAQ - jQuery
+
+$(document).ready(function() {
+
+    $(".faq-question").on("click", function() {
+
+        $(this).next(".faq-answer").slideToggle(300);
+
+        $(this).toggleClass("active");
+
+        if ($(this).hasClass("active")) {
+
+            $(this).find(".faq-icon").text("-");
+
+            $(this).attr("aria-expanded", "true");
+
+        } else {
+
+            $(this).find(".faq-icon").text("+");
+
+            $(this).attr("aria-expanded", "false");
+        }
+
+    });
+
+});

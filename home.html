@@ -495,6 +495,81 @@
     margin-top: clamp(28px, 4vw, 56px);
 }
 
+
+/*Fillimi i faq*/
+
+.home-faq {
+    max-width: 850px;
+    margin: 80px auto;
+    padding: 0 20px;
+}
+
+.home-faq h2 {
+    text-align: center;
+    font-size: clamp(28px, 4vw, 42px);
+    color: #2d3748;
+    margin-bottom: 40px;
+}
+.faq-item {
+    background-color: white;
+    border-radius: 16px;
+    margin-bottom: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+}
+.faq-question {
+    width: 100%;
+    padding: 22px 25px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+
+    background-color: white;
+    color: #2d3748;
+
+    border: none;
+    cursor: pointer;
+
+    font-family: inherit;
+    font-size: 17px;
+    font-weight: 600;
+    text-align: left;
+
+    transition: background-color 0.3s;
+}
+
+
+.faq-question:hover {
+    background-color: #fff0f3;
+}
+
+.faq-question.active {
+    background-color: #f8dce2;
+}
+.faq-icon {
+    font-size: 26px;
+    font-weight: bold;
+    color: #2d3748;
+}
+.faq-answer {
+    display: none;
+    padding: 20px 25px;
+    margin: 0;
+
+    font-size: 16px;
+    line-height: 1.7;
+    color: #555;
+    text-align: left;
+}
+.faq-question:focus-visible {
+    outline: 3px solid #2d3748;
+    outline-offset: -3px;
+}
+/*fundi i faq*/
+
+
 .home-review {
     display: flex;
     flex-direction: column;
@@ -595,6 +670,8 @@
 
 </style>
 </head>
+<!-- jQuery library -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
 <script src="js/home.js" defer></script>
 <body class="site-page">
     
@@ -808,6 +885,88 @@
        <button type="button" id="showReviews" aria-expanded="false" aria-controls="reviewsContainer">
             Show More Reviews
        </button>
+<!-- Fillimi i FAQ -->
+
+<section class="home-faq" aria-labelledby="faq-title">
+
+    <h2 id="faq-title">Frequently Asked Questions</h2>
+
+    <div class="faq-item">
+
+        <button type="button" class="faq-question"
+                aria-expanded="false" aria-controls="answer1">
+
+            How can I request a quote?
+
+            <span class="faq-icon" aria-hidden="true">+</span>
+
+        </button>
+
+        <p class="faq-answer" id="answer1">
+            You can fill out the Request a Quote form
+            on our Contact Us page.
+        </p>
+
+    </div>
+
+    <div class="faq-item">
+
+        <button type="button" class="faq-question"
+                aria-expanded="false" aria-controls="answer2">
+
+            Can I customize my trip?
+
+            <span class="faq-icon" aria-hidden="true">+</span>
+
+        </button>
+
+        <p class="faq-answer" id="answer2">
+            Yes, you can personalize your trip based on
+            your interests, preferences and travel dates.
+        </p>
+
+    </div>
+
+    <div class="faq-item">
+
+        <button type="button" class="faq-question"
+                aria-expanded="false" aria-controls="answer3">
+
+            Which destinations do you offer?
+
+            <span class="faq-icon" aria-hidden="true">+</span>
+
+        </button>
+
+        <p class="faq-answer" id="answer3">
+            Explore beautiful destinations in Albania,
+            Kosovo, Montenegro and North Macedonia.
+        </p>
+
+    </div>
+
+    <div class="faq-item">
+
+        <button type="button" class="faq-question"
+                aria-expanded="false" aria-controls="answer4">
+
+            How can I contact your agency?
+
+            <span class="faq-icon" aria-hidden="true">+</span>
+
+        </button>
+
+        <p class="faq-answer" id="answer4">
+            You can find our email address and phone
+            number on the Contact Us page.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- Fundi i FAQ -->
+
 
         <section class="home-quote" aria-labelledby="home-quote-title">
             <h2 id="home-quote-title">Ready for <em>your next trip?</em></h2>
