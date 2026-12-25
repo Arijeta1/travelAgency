@@ -226,7 +226,8 @@ h1 em {
   line-height: 1.65;
 }
 
-.about__story[hidden] {
+.about__story[hidden],
+.about__button[hidden] {
   display: none;
 }
 
