@@ -155,3 +155,26 @@ main h1 em {
   background-color: #2D3748;
   color: white;
 }
+
+#favorites-count {
+  width: fit-content;
+  margin: 14px 0 0;
+  padding: 6px 12px;
+  border: 1px solid #e0cdd3;
+  border-radius: 999px;
+  background-color: #fbe4e5;
+  color: #2d3748;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+#favorites-count:hover,
+#favorites-count[aria-pressed="true"] {
+  border-color: #2d3748;
+  background-color: #2d3748;
+  color: #fffdf8;
+}
+
+#favorites-empty {
+  margin-top: 12px;
+}
